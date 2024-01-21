@@ -1,0 +1,66 @@
+{
+  "Global": {
+    "learn-more": "Dowiedz się więcej"
+  },
+  "Hero": {
+    "years-of-experience": "Lat <br/> Doświadczenia",
+    "satisfied-clients": "Zadowolonych <br/> Klientów",
+    "completed-packages": "Wykonanych <br/> Opakowań",
+    "title": "Najlepszej jakości <br/> opakowania foliowe <br/> w Twojej okolicy",
+    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
+    "choose-offer": "Wybierz ofertę"
+  },
+  "Navbar": {
+    "home": "Strona główna",
+    "about-us": "O nas",
+    "offer": "Oferta",
+    "opinions": "Opinie",
+    "find-us": "Znajdź nas",
+    "contact": "Skontaktuj się"
+  },
+  "About-us": {
+    "title": "Dowiedz się więcej <br/> o naszej działalności",
+    "subtitle": "Firma W&W s.c.od 20 lat jest producentem opakowań foliowych. Doświadczenie oraz profesjonalny zespół pracowników są gwarancją najwyższej jakości oferowanych produktów. Jeśli szukasz opakowania, chcesz ulepszyć proces pakowania lub po prostu odświeżyć szatę graficzną zapoznaj się z naszą ofertą handlową.",
+    "great-experience": "Duże doświadczenie",
+    "many-satisfied-customers": "Wielu zadowolonych klientów",
+    "several-hundred-completed-projects": "Kilka set zrealizowanych projektów",
+    "clients-opinions": "Opinie klientów"
+  },
+  "What-we-can-offer": {
+    "title": "Sprawdź, co możemy <br/> Ci zaoferować",
+    "ldpe-packaging": "Opakowania LDPE",
+    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "i-choose-this-offer": "Wybieram tę ofertę",
+    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-printing": "Nadruk fleksograficzny",
+    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+  },
+  "Ours-products": {
+    "do-you-have-a-question": "Masz pytanie?",
+    "title": "Nasze opakowania <br/> dla Twoich produktów",
+    "coal": "Węgiel",
+    "briquette": "Brykiet",
+    "pellet": "Pellet",
+    "fertilizers": "Nawozy sztuczne",
+    "loose-materials": "Materiały sypkie"
+  },
+  "Ours-clients": {
+    "title": "Sprawdź co mówią o <br/> nas nasi klienci",
+    "flexographic": "Fleksodruk",
+    "ldpe": "LDPE"
+  },
+  "Our-headquarters": {
+    "title": "Tu znajduje się nasza <br/> siedziba, zapraszamy!",
+    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+  },
+  "Footer": {
+    "description": "W&W s.c. to zespół profesjonalistów, <br/> którzy dostarczą Ci najlepszą jakość <br/> wybranych przez Ciebie usług.",
+    "company-data": "Dane firmy",
+    "page-made-by": "Strona wykonana przez: "
+  }
+}

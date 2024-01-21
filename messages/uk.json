@@ -1,0 +1,67 @@
+{
+  "Global": {
+    "learn-more": "Дізнатися більше"
+  },
+  "Hero": {
+    "years-of-experience": " Років <br/> Досвіду ",
+    "satisfied-clients": "Задоволені <br/> Клієнти",
+    "completed-packages": "Завершені <br/> Пакети",
+    "title": "Найкраща якість <br/> упаковки у вашому регіоні",
+    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
+    "choose-offer": "Оберіть пропозицію"
+  },
+  "Navbar": {
+    "home": "Головна",
+    "about-us": "Про нас",
+    "offer": "Пропозиція",
+    "opinions": "Думки",
+    "find-us": "Знайдіть нас",
+    "contact": "Зв'яжіться з нами"
+  },
+  "About-us": {
+    "title": "Дізнайтеся більше <br/> про наш бізнес",
+    "subtitle": "W&W s.c. виробляє фольговану упаковку протягом 20 років. Досвід та професійна команда працівників гарантують найвищу якість пропонованих товарів. Якщо ви шукаєте упаковку, хочете покращити упаковочний процес або просто оновити графічний дизайн, ознайомтесь з нашою комерційною пропозицією.",
+    "great-experience": "Обширний досвід",
+    "many-satisfied-customers": "Багато задоволених клієнтів",
+    "several-hundred-completed-projects": "Декілька сотень завершених проектів",
+    "clients-opinions": "Думки клієнтів"
+  },
+  "What-we-can-offer": {
+    "title": "Перегляньте, що <br/> ми можемо вам запропонувати",
+    "ldpe-packaging": "UPЕ Упаковка",
+    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "i-choose-this-offer": "Я обираю цю пропозицію",
+    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-printing": "Флексографський друк",
+    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+  },
+  "Ours-products": {
+    "do-you-have-a-question": "У вас є питання?",
+    "title": "Наша упаковка <br/> для ваших продуктів",
+
+    "coal": "Вугілля",
+    "briquette": "Брикет",
+    "pellet": "Пелета",
+    "fertilizers": "Добрива",
+    "loose-materials": "Вільні матеріали"
+  },
+  "Ours-clients": {
+    "title": "Перевірте, що наші клієнти <br/> говорять про нас",
+    "flexographic": "Флексографський",
+    "ldpe": "UPЕ"
+  },
+  "Our-headquarters": {
+    "title": "Ось наша головна квартира, ласкаво просимо!",
+    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+  },
+  "Footer": {
+    "description": "W&W s.c. - це команда професіоналів <br/> яка поставить на вас найвищу якість <br/> обраних вами послуг.",
+    "company-data": "Дані компанії",
+    "page-made-by": "Сторінка створена: "
+  }
+}

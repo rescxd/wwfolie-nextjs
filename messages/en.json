@@ -1,0 +1,66 @@
+{
+  "Global": {
+    "learn-more": "Learn more"
+  },
+  "Hero": {
+    "years-of-experience": " Years of <br/> Experience ",
+    "satisfied-clients": "Satisfied <br/> Clients",
+    "completed-packages": "Completed <br/> Packages",
+    "title": "Best quality <br/> packaging in your area",
+    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
+    "choose-offer": "Choose an offer"
+  },
+  "Navbar": {
+    "home": "Home",
+    "about-us": "About",
+    "offer": "Offer",
+    "opinions": "Opinions",
+    "find-us": "Find Us",
+    "contact": "Contact us"
+  },
+  "About-us": {
+    "title": "Learn more <br/> about our business",
+    "subtitle": "W&W s.c. has been a producer of foil packaging for 20 years. The experience and professional team of employees guarantee the highest quality of offered products. If you are looking for packaging, want to improve the packing process, or simply refresh the graphic design, explore our commercial offer.",
+    "great-experience": "Extensive experience",
+    "many-satisfied-customers": "Many satisfied customers",
+    "several-hundred-completed-projects": "Several hundred completed projects",
+    "clients-opinions": "Client opinions"
+  },
+  "What-we-can-offer": {
+    "title": "Check out what <br/> we can offer you",
+    "ldpe-packaging": "LDPE Packaging",
+    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "i-choose-this-offer": "I choose this offer",
+    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-printing": "Flexographic Printing",
+    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+  },
+  "Ours-products": {
+    "do-you-have-a-question": "Do you have a question?",
+    "title": "Our packaging <br/> for your products",
+    "coal": "Coal",
+    "briquette": "Briquette",
+    "pellet": "Pellet",
+    "fertilizers": "Fertilizers",
+    "loose-materials": "Loose Materials"
+  },
+  "Ours-clients": {
+    "title": "Check what our clients <br/> are saying about us",
+    "flexographic": "Flexographic",
+    "ldpe": "LDPE"
+  },
+  "Our-headquarters": {
+    "title": "Here is our headquarters, welcome!",
+    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+  },
+  "Footer": {
+    "description": "W&W s.c. is a team of professionals <br/> who will deliver the best quality <br/> of the services you choose.",
+    "company-data": "Company data",
+    "page-made-by": "Page created by: "
+  }
+}

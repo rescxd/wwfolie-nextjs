@@ -1,0 +1,66 @@
+{
+  "Global": {
+    "learn-more": "Sužinok daugiau"
+  },
+  "Hero": {
+    "years-of-experience": " Metų <br/> Patirtis ",
+    "satisfied-clients": "Patenkinti <br/> Klientai",
+    "completed-packages": "Baigti <br/> Paketai",
+    "title": "Geriausios kokybės <br/> įpakavimas jūsų regione",
+    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
+    "choose-offer": "Pasirinkite pasiūlymą"
+  },
+  "Navbar": {
+    "home": "Pradžia",
+    "about-us": "Apie mus",
+    "offer": "Pasiūlymas",
+    "opinions": "Nuomonės",
+    "find-us": "Raskite mus",
+    "contact": "Susisiekite su mumis"
+  },
+  "About-us": {
+    "title": "Sužinokite daugiau <br/> apie mūsų verslą",
+    "subtitle": "W&W s.c. yra folijos įpakavimo gamintojas jau 20 metų. Darbuotojų patirtis ir profesionalus komandos įgūdžiai garantuoja aukščiausią pasiūlytų produktų kokybę. Jei ieškote įpakavimo, norite pagerinti įpakavimo procesą arba tiesiog atnaujinti grafinį dizainą, ištirkite mūsų komercinį pasiūlymą.",
+    "great-experience": "Plati patirtis",
+    "many-satisfied-customers": "Daug patenkintų klientų",
+    "several-hundred-completed-projects": "Keli šimtai baigtų projektų",
+    "clients-opinions": "Klientų nuomonės"
+  },
+  "What-we-can-offer": {
+    "title": "Pažiūrėkite, ką <br/> galime jums pasiūlyti",
+    "ldpe-packaging": "LDPE Įpakavimas",
+    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "i-choose-this-offer": "Aš pasirenku šį pasiūlymą",
+    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-printing": "Fleksografinė spauda",
+    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+  },
+  "Ours-products": {
+    "do-you-have-a-question": "Ar turite klausimą?",
+    "title": "Mūsų įpakavimas <br/> jūsų produktams",
+    "coal": "Anglys",
+    "briquette": "Briketas",
+    "pellet": "Granulė",
+    "fertilizers": "Trąšos",
+    "loose-materials": "Laisvos medžiagos"
+  },
+  "Ours-clients": {
+    "title": "Patikrinkite, ką sako mūsų klientai <br/> apie mus",
+    "flexographic": "Fleksografinis",
+    "ldpe": "LDPE"
+  },
+  "Our-headquarters": {
+    "title": "Čia yra mūsų centrinė būstinė, laukiami!",
+    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+  },
+  "Footer": {
+    "description": "W&W s.c. yra profesionalų komanda, <br/> kuri pristatys geriausią jūsų pasirinktų paslaugų kokybę.",
+    "company-data": "Įmonės duomenys",
+    "page-made-by": "Puslapį sukūrė: "
+  }
+}

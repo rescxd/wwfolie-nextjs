@@ -1,0 +1,137 @@
+"use client";
+
+import { Link, usePathname } from "@/navigation";
+
+import logo from "@/media/logo.svg";
+import { Bars3CenterLeftIcon } from "@heroicons/react/24/outline";
+import { useTranslations } from "next-intl";
+import Image from "next/image";
+import { useEffect, useState } from "react";
+import ChangeLanguage from "./navbar/change-language";
+
+const Navbar: React.FC = () => {
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [isCollapsed, setIsCollapsed] = useState(false);
+
+  const currentPath = usePathname();
+
+  const navbarTranslations = useTranslations("Navbar");
+
+  useEffect(() => {
+    addEventListener("scroll", handleScroll);
+    handleScroll();
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
+  const handleScroll = () => {
+    if (window.scrollY > 0) {
+      setIsScrolled(true);
+    } else {
+      setIsScrolled(false);
+    }
+  };
+
+  const navbarLinks = [
+    {
+      name: navbarTranslations("home"),
+      href: "/",
+    },
+    {
+      name: navbarTranslations("about-us"),
+      href: "/#about-us",
+    },
+    {
+      name: navbarTranslations("offer"),
+      href: "/#offer",
+    },
+    {
+      name: navbarTranslations("opinions"),
+      href: "/#opinions",
+    },
+    {
+      name: navbarTranslations("find-us"),
+      href: "/#find-us",
+    },
+  ];
+
+  return (
+    <nav
+      className={`fixed left-0 right-0 top-0 z-40 ${
+        isScrolled &&
+        "bg-[#F7F7F7] shadow-[0px_4px_40px_0px_rgba(32,_36,_48,_0.07)] lg:bg-white"
+      } ${isCollapsed && "h-screen bg-[#F7F7F7]"}`}
+    >
+      <div
+        className={`container mx-auto flex items-center justify-center transition-all duration-300 ${isScrolled ? "py-[52px] lg:py-8" : "py-[52px]"}`}
+      >
+        <Link
+          href="/#home"
+          className="flex items-center gap-5 text-lg font-semibold leading-none text-[#202430]"
+        >
+          <Image
+            src={logo}
+            alt="wwfolie logo"
+            className="h-11 w-auto -translate-y-1"
+          />
+          <span className="font-semibold">W & W s.c.</span>
+        </Link>
+
+        <div className="ml-32 hidden lg:flex">
+          <ul className="flex gap-10">
+            {navbarLinks.map((link, index) => (
+              <li
+                key={index}
+                className={`font-medium transition-all ${currentPath == link.href ? "text-[#0066A8]" : "text-[#1C1C1C]"}`}
+              >
+                <Link href={link.href}>{link.name}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="flex flex-1 justify-end">
+          <div className="hidden items-center justify-center lg:flex">
+            <ChangeLanguage />
+          </div>
+          <Link
+            href="/contact-us"
+            className="hidden rounded-[5px] bg-[#0066A8] px-9 py-6 text-lg text-white hover:bg-[#2883EE] lg:block"
+          >
+            <p className="font-semibold">{navbarTranslations("contact")}</p>
+          </Link>
+          <button onClick={() => setIsCollapsed((prev) => !prev)}>
+            <Bars3CenterLeftIcon className="h-8 w-8 rotate-180 text-[#202430] lg:hidden" />
+          </button>
+        </div>
+      </div>
+      <div
+        className={`mt-4 w-full flex-grow justify-center lg:hidden ${
+          isCollapsed ? "block bg-[#F7F7F7]" : "hidden"
+        } `}
+      >
+        <ul className="grid items-center justify-center gap-20 pb-4 text-center">
+          <ChangeLanguage />
+          <div className="grid gap-y-12">
+            {navbarLinks.map((link, index) => (
+              <li
+                key={index}
+                className={`font-semibold ${currentPath == link.href ? "text-[#0066A8]" : "text-[#1C1C1C]/80"}`}
+              >
+                <Link href={link.href}>{link.name}</Link>
+              </li>
+            ))}
+          </div>
+          <Link
+            href="/contact-us"
+            className="rounded-[5px] bg-[#0066A8] px-9 py-6 text-lg text-white hover:bg-[#2883EE]"
+          >
+            <p className="font-semibold">{navbarTranslations("contact")}</p>
+          </Link>
+        </ul>
+      </div>
+    </nav>
+  );
+};
+
+export default Navbar;

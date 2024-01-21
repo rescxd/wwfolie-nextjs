@@ -1,0 +1,66 @@
+{
+  "Global": {
+    "learn-more": "Scopri di più"
+  },
+  "Hero": {
+    "years-of-experience": " Anni di <br/> Esperienza ",
+    "satisfied-clients": "Clienti <br/> Soddisfatti",
+    "completed-packages": "Pacchetti <br/> Completati",
+    "title": "Migliore qualità <br/> imballaggio nella tua zona",
+    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
+    "choose-offer": "Scegli un'offerta"
+  },
+  "Navbar": {
+    "home": "Home",
+    "about-us": "Chi siamo",
+    "offer": "Offerta",
+    "opinions": "Opinioni",
+    "find-us": "Trova noi",
+    "contact": "Contattaci"
+  },
+  "About-us": {
+    "title": "Scopri di più <br/> sulla nostra azienda",
+    "subtitle": "W&W s.c. è stata produttrice di imballaggi in pellicola per 20 anni. L'esperienza e il team professionale dei dipendenti garantiscono la massima qualità dei prodotti offerti. Se stai cercando imballaggi, vuoi migliorare il processo di imballaggio o semplicemente rinfrescare il design grafico, esplora la nostra offerta commerciale.",
+    "great-experience": "Vasta esperienza",
+    "many-satisfied-customers": "Molti clienti soddisfatti",
+    "several-hundred-completed-projects": "Diversi centinaia di progetti completati",
+    "clients-opinions": "Opinioni dei clienti"
+  },
+  "What-we-can-offer": {
+    "title": "Scopri cosa <br/> possiamo offrirti",
+    "ldpe-packaging": "Imballaggi LDPE",
+    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "i-choose-this-offer": "Scelgo questa offerta",
+    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-printing": "Stampa flexografica",
+    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
+    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+  },
+  "Ours-products": {
+    "do-you-have-a-question": "Hai una domanda?",
+    "title": "I nostri imballaggi <br/> per i tuoi prodotti",
+    "coal": "Carbone",
+    "briquette": "Briquette",
+    "pellet": "Pellet",
+    "fertilizers": "Fertilizzanti",
+    "loose-materials": "Materiali sfusi"
+  },
+  "Ours-clients": {
+    "title": "Guarda cosa dicono i nostri clienti <br/> su di noi",
+    "flexographic": "Flexografico",
+    "ldpe": "LDPE"
+  },
+  "Our-headquarters": {
+    "title": "Ecco la nostra sede, benvenuto!",
+    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+  },
+  "Footer": {
+    "description": "W&W s.c. è un team di professionisti <br/> che offrirà la migliore qualità <br/> dei servizi che scegli.",
+    "company-data": "Dati aziendali",
+    "page-made-by": "Pagina creata da: "
+  }
+}
