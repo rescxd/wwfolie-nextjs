@@ -118,7 +118,9 @@ const Navbar: React.FC = () => {
                 key={index}
                 className={`font-semibold ${currentPath == link.href ? "text-[#0066A8]" : "text-[#1C1C1C]/80"}`}
               >
-                <Link href={link.href}>{link.name}</Link>
+                <Link href={link.href} onClick={() => setIsCollapsed(false)}>
+                  {link.name}
+                </Link>
               </li>
             ))}
           </div>
