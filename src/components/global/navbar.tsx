@@ -60,11 +60,11 @@ const Navbar: React.FC = () => {
     <nav
       className={`fixed left-0 right-0 top-0 z-40 ${
         isScrolled &&
-        "bg-[#F7F7F7] shadow-[0px_4px_40px_0px_rgba(32,_36,_48,_0.07)] lg:bg-white"
+        "bg-[#F7F7F7] shadow-[0px_4px_40px_0px_rgba(32,_36,_48,_0.07)] xl:bg-white"
       } ${isCollapsed && "h-screen bg-[#F7F7F7]"}`}
     >
       <div
-        className={`container mx-auto flex items-center justify-center transition-all duration-300 ${isScrolled ? "py-[52px] lg:py-8" : "py-[52px]"}`}
+        className={`container mx-auto flex items-center justify-center transition-all duration-300 ${isScrolled ? "py-[52px] xl:py-8" : "py-[52px]"}`}
       >
         <Link
           href="/#home"
@@ -78,7 +78,7 @@ const Navbar: React.FC = () => {
           <span className="font-semibold">W & W s.c.</span>
         </Link>
 
-        <div className="ml-32 hidden lg:flex">
+        <div className="ml-32 hidden xl:flex">
           <ul className="flex gap-10">
             {navbarLinks.map((link, index) => (
               <li
@@ -91,22 +91,22 @@ const Navbar: React.FC = () => {
           </ul>
         </div>
         <div className="flex flex-1 justify-end">
-          <div className="hidden items-center justify-center lg:flex">
+          <div className="hidden items-center justify-center xl:flex">
             <ChangeLanguage />
           </div>
           <Link
             href="/contact-us"
-            className="hidden rounded-[5px] bg-[#0066A8] px-9 py-6 text-lg text-white hover:bg-[#2883EE] lg:block"
+            className="hidden rounded-[5px] bg-[#0066A8] px-9 py-6 text-lg text-white hover:bg-[#2883EE] xl:block"
           >
             <p className="font-semibold">{navbarTranslations("contact")}</p>
           </Link>
           <button onClick={() => setIsCollapsed((prev) => !prev)}>
-            <Bars3CenterLeftIcon className="h-8 w-8 rotate-180 text-[#202430] lg:hidden" />
+            <Bars3CenterLeftIcon className="h-8 w-8 rotate-180 text-[#202430] xl:hidden" />
           </button>
         </div>
       </div>
       <div
-        className={`mt-4 w-full flex-grow justify-center lg:hidden ${
+        className={`mt-4 w-full flex-grow justify-center xl:hidden ${
           isCollapsed ? "block bg-[#F7F7F7]" : "hidden"
         } `}
       >
