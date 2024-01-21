@@ -2,15 +2,18 @@ import { Link } from "@/navigation";
 import Image, { StaticImageData } from "next/image";
 
 import checkIconSVG from "@/media/check-icon.svg";
+import { useTranslations } from "next-intl";
 
 interface HeroProps {
   title: string;
   desc: string;
   img: StaticImageData;
-  features: string[];
+  features?: string[];
 }
 
 const Hero: React.FC<HeroProps> = ({ title, desc, img, features }) => {
+  const t = useTranslations("Global");
+
   return (
     <section id="home">
       <div className="container mx-auto h-full px-8 pt-48 lg:pt-56">
@@ -25,29 +28,31 @@ const Hero: React.FC<HeroProps> = ({ title, desc, img, features }) => {
             <p className="text-center text-[15px] font-medium leading-7 text-[#1C1C1C]/80 lg:text-left lg:text-base">
               {desc}
             </p>
-            <div className="grid items-center justify-center gap-[30px] lg:items-start lg:justify-normal">
-              {features.map((item, index) => (
-                <div key={index} className="inline-flex items-center">
-                  <Image
-                    src={checkIconSVG}
-                    alt="check-icon"
-                    width={26}
-                    height={26}
-                  />
+            {features && (
+              <div className="grid items-center justify-center gap-[30px] lg:items-start lg:justify-normal">
+                {features.map((item, index) => (
+                  <div key={index} className="inline-flex items-center">
+                    <Image
+                      src={checkIconSVG}
+                      alt="check-icon"
+                      width={26}
+                      height={26}
+                    />
 
-                  <span className="ml-5 w-[200px] text-left text-[15px] font-semibold leading-8 text-[#1C1C1C]/80 lg:w-full lg:text-[18px]">
-                    {item}
-                  </span>
-                </div>
-              ))}
-            </div>
+                    <span className="ml-5 w-[200px] text-left text-[15px] font-semibold leading-8 text-[#1C1C1C]/80 lg:w-full lg:text-[18px]">
+                      {item}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            )}
             <div className="flex w-full items-center justify-center lg:justify-normal">
               <Link
                 href="/contact-us"
                 className="w-fit rounded-[5px] bg-[#0066A8] px-5 py-6 lg:px-9"
               >
                 <p className="text-[15px] font-semibold leading-6 text-[#FFFFFF] lg:text-[18px]">
-                  Złóż zamówienie
+                  {t("make-order")}
                 </p>
               </Link>
             </div>

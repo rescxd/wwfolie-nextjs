@@ -1,6 +1,7 @@
 {
   "Global": {
-    "learn-more": "Sužinok daugiau"
+    "learn-more": "Sužinok daugiau",
+    "make-order": "Užsisakyti"
   },
   "Hero": {
     "years-of-experience": " Metų <br/> Patirtis ",
@@ -62,5 +63,88 @@
     "description": "W&W s.c. yra profesionalų komanda, <br/> kuri pristatys geriausią jūsų pasirinktų paslaugų kokybę.",
     "company-data": "Įmonės duomenys",
     "page-made-by": "Puslapį sukūrė: "
+  },
+  "Flexographic-page": {
+    "title": "Fleksografinė spauda",
+    "desc": "Taip pat turime dvi fleksografinės spaudos mašinas.",
+    "features": [
+      "Fleksografinės spaudos mašina, 4-ių spalvų",
+      "Fleksografinės spaudos mašina, 6-ių spalvų"
+    ],
+    "items": [
+      {
+        "title": "Fleksografinės spaudos mašina, 4-ių spalvų",
+        "lists": [
+          {
+            "title": "Spausdinimo parametrai",
+            "list": ["maks. plotis 670 mm", "maks. ilgis 950 mm"]
+          },
+          {
+            "title": "Spausdinimo išdėstymas",
+            "list": [
+              "3 spalvos priekyje + 1 spalva gale",
+              "2 spalvos priekyje + 2 spalvos gale",
+              "1 spalva priekyje + 3 spalvos gale"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Fleksografinės spaudos mašina, 6-ių spalvų",
+        "lists": [
+          {
+            "title": "Spausdinimo parametrai",
+            "list": ["maks. plotis 1 200 mm", "maks. ilgis 1 000 mm"]
+          },
+          {
+            "title": "Spausdinimo išdėstymas",
+            "list": ["6 spalvos priekyje + 6 spalvos gale"]
+          }
+        ]
+      }
+    ]
+  },
+  "Ldpe-page": {
+    "title": "LDPE pakuotės",
+    "desc": "Mūsų gaminami plastikiniai maišai ir rankenos skirti rankiniam ir automatiniam pakavimui gali būti su šoniniai įlenkimais, neslystančiais priedais ir perforacija. Klientui pageidaujant taip pat gali būti su įvairiais priedais gerinančiais jų naudojimo savybes, pvz. slidumo, antiblokavimo, antistatines bei su UV stabilizatoriais. Taip pat gaminame plastikinius maišelius su rankena (trijų skylių).",
+    "items": [
+      {
+        "title": "Plastikinis maišelis",
+        "list": [
+          "Minimaliai: plotis 220 mm, storis 20 µm",
+          "Pasirinktinai: perforacija, trijų skylių rankena"
+        ]
+      },
+      {
+        "title": "Plastikinis maišelis su vidiniais įlenkimais",
+        "list": [
+          "Minimaliai: plotis 220 mm, storis 20 µm",
+          "Pasirinktinai: su neslystančia juostele nuo 400 mm, perforacija, trijų skylių rankena"
+        ]
+      },
+      {
+        "title": "Juosta",
+        "list": [
+          "Minimaliai: plotis 220 mm, storis 20 µm",
+          "Pasirinktinai: perforacija"
+        ]
+      },
+      {
+        "title": "Plastikinė rankovė",
+        "list": [
+          "Minimaliai: plotis 220 mm, storis 20 µm",
+          "Pasirinktinai: perforacija"
+        ]
+      },
+      {
+        "title": "Plastikinė rankovė su vidiniai įlenkimais",
+        "list": [
+          "Minimaliai: plotis 220 mm, storis 20 µm",
+          "Pasirinktinai: su neslystančia juostele nuo 400 mm, perforacija"
+        ]
+      }
+    ],
+    "not-found": "Neradote čia nieko tinkamo?",
+    "contact-us": "Susisiekite su mumis"
   }
 }

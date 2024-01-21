@@ -1,6 +1,7 @@
 {
   "Global": {
-    "learn-more": "Dowiedz się więcej"
+    "learn-more": "Dowiedz się więcej",
+    "make-order": "Złóż zamówienie"
   },
   "Hero": {
     "years-of-experience": "Lat <br/> Doświadczenia",
@@ -62,5 +63,88 @@
     "description": "W&W s.c. to zespół profesjonalistów, <br/> którzy dostarczą Ci najlepszą jakość <br/> wybranych przez Ciebie usług.",
     "company-data": "Dane firmy",
     "page-made-by": "Strona wykonana przez: "
+  },
+  "Flexographic-page": {
+    "title": "Nadruk fleksograficzny",
+    "desc": "W ramach prowadzonej działalności posiadamy dwie drukarki fleksograficzne.",
+    "features": [
+      "Drukarka fleksograficzna 4-kolorowa",
+      "Drukarka fleksograficzna 6-kolorowa"
+    ],
+    "items": [
+      {
+        "title": "Drukarka fleksograficzna 4-kolorowa",
+        "lists": [
+          {
+            "title": "Parametry nadruku",
+            "list": ["nadruk max szerokość 670 mm", "max raport 950 mm"]
+          },
+          {
+            "title": "Druk w układzie",
+            "list": [
+              "3 kolory z przodu + 1 kolor z tyłu",
+              "2 kolory z przodu + 2 kolory z tyłu",
+              "1 kolor z przodu + 3 kolory z tyłu"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Drukarka fleksograficzna 6-kolorowa",
+        "lists": [
+          {
+            "title": "Parametry nadruku",
+            "list": ["nadruk max szerokość 1 200 mm", "max raport 1 000 mm"]
+          },
+          {
+            "title": "Druk w układzie",
+            "list": ["6 kolorów z przodu + 6 kolorów z tyłu"]
+          }
+        ]
+      }
+    ]
+  },
+  "Ldpe-page": {
+    "title": "Opakowania LDPE",
+    "desc": "Produkowane przez nas worki i rękawy foliowe do ręcznego i automatycznego pakowania mogą posiadać fałdy boczne oraz być zaopatrzone w moletkę antypoślizgową i perforację. Na życzenie klienta opakowania mogą zawierać różne dodatki poprawiające ich właściwości użytkowe tj. poślizgowe, antyblokowe, antystatyczne oraz stabilizatory UV. Produkujemy również workifoliowe z rączką (na 3 palce).",
+    "items": [
+      {
+        "title": "Worek foliowy",
+        "list": [
+          "Minimalna: szerokość 220mm, grubość 20um",
+          "Opcjonalnie: perforacja, uchwyt na 3 palce"
+        ]
+      },
+      {
+        "title": "Worek foliowy z fałdą boczną",
+        "list": [
+          "Minimalna: szerokość 220mm, grubość 20um",
+          "Opcjonalnie: moletka antypoślizgowa od 400mm, perforacja, uchwyt na 3 palce"
+        ]
+      },
+      {
+        "title": "Taśma",
+        "list": [
+          "Minimalna: szerokość 220mm, grubość 20um",
+          "Opcjonalnie: perforacja"
+        ]
+      },
+      {
+        "title": "Rękaw foliowy",
+        "list": [
+          "Minimalna: szerokość 220mm, grubość 20um",
+          "Opcjonalnie: perforacja"
+        ]
+      },
+      {
+        "title": "Rękaw foliowy z zakładką",
+        "list": [
+          "Minimalna: szerokość 220mm, grubość 20um",
+          "Opcjonalnie: moletka antypoślizgowa od 400mm, perforacja"
+        ]
+      }
+    ],
+    "not-found": "Nie znalazłeś tu nic dla siebie?",
+    "contact-us": "Skontaktuj się z nami"
   }
 }

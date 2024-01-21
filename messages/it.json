@@ -1,6 +1,7 @@
 {
   "Global": {
-    "learn-more": "Scopri di più"
+    "learn-more": "Scopri di più",
+    "make-order": "Effettua l'ordine"
   },
   "Hero": {
     "years-of-experience": " Anni di <br/> Esperienza ",
@@ -62,5 +63,88 @@
     "description": "W&W s.c. è un team di professionisti <br/> che offrirà la migliore qualità <br/> dei servizi che scegli.",
     "company-data": "Dati aziendali",
     "page-made-by": "Pagina creata da: "
+  },
+  "Flexographic-page": {
+    "title": "Stampa flessografica",
+    "desc": "Nell'ambito della nostra attività abbiamo due macchine da stampa flessografica.",
+    "features": [
+      "Macchina da stampa flessografica a 4 colori",
+      "Macchina da stampa flessografica a 6 colori"
+    ],
+    "items": [
+      {
+        "title": "Macchina da stampa flessografica a 4 colori",
+        "lists": [
+          {
+            "title": "Parametri di stampa",
+            "list": ["larghezza max 670 mm", "rapporto max 950 mm"]
+          },
+          {
+            "title": "Stampa nel layout",
+            "list": [
+              "3 colori davanti + 1 colore dietro",
+              "2 colori davanti + 2 colori dietro",
+              "1 colore davanti + 3 colori dietro"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Macchina da stampa flessografica a 6 colori",
+        "lists": [
+          {
+            "title": "Parametri di stampa",
+            "list": ["larghezza max 1 200 mm", "rapporto max 1 000 mm"]
+          },
+          {
+            "title": "Stampa nel layout",
+            "list": ["6 colori davanti + 6 colori dietro"]
+          }
+        ]
+      }
+    ]
+  },
+  "Ldpe-page": {
+    "title": "Imballaggi in LDPE",
+    "desc": "I sacchetti e film tubolari per l'imballaggio manuale e automatico di nostra produzione possono essere avere soffietti laterali ed essere dotati di goffratura antiscivolo e perforazione. Su richiesta del cliente, l'imballaggio può contenere vari additivi che ne migliorano le proprietà funzionali, come ad esempio antiscivolo, antiblocco, antistatico e stabilizzatori UV. Produciamo anche sacchetti di plastica con un manico (per 3 dita).",
+    "items": [
+      {
+        "title": "Sacco in plastica",
+        "list": [
+          "Minimale: larghezza 220 mm, spessore 20 µm",
+          "Opzionale: perforazione, manico per 3 dita"
+        ]
+      },
+      {
+        "title": "Sacco in plastica con soffietto laterale",
+        "list": [
+          "Minimale: larghezza 220 mm, spessore 20 µm",
+          "Opzionale: goffratura antiscivolo da 400 millimetri, perforazione, manico per 3 dita"
+        ]
+      },
+      {
+        "title": "Nastro",
+        "list": [
+          "Minimale: larghezza 220 mm, spessore 20 µm",
+          "Opzionale: perforazione"
+        ]
+      },
+      {
+        "title": "Film tubolare",
+        "list": [
+          "Minimale: larghezza 220 mm, spessore 20 µm",
+          "Opzionale: perforazione"
+        ]
+      },
+      {
+        "title": "Film tubolare monopiega",
+        "list": [
+          "Minimale: larghezza 220 mm, spessore 20 µm",
+          "Opzionale: goffratura antiscivolo da 400 millimetri, perforazione"
+        ]
+      }
+    ],
+    "not-found": "Non hai trovato quello che cercavi?",
+    "contact-us": "Contattaci"
   }
 }

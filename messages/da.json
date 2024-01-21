@@ -1,6 +1,7 @@
 {
   "Global": {
-    "learn-more": "Læs mere"
+    "learn-more": "Læs mere",
+    "make-order": "Afgiv bestilling"
   },
   "Hero": {
     "years-of-experience": " Års <br/> Erfaring ",
@@ -62,5 +63,88 @@
     "description": "W&W s.c. er et hold af fagfolk <br/> der vil levere den bedste kvalitet <br/> af de tjenester, du vælger.",
     "company-data": "Firmaoplysninger",
     "page-made-by": "Side lavet af: "
+  },
+  "Flexographic-page": {
+    "title": "Flexografisk overprint",
+    "desc": "I rammer af vores virksomhed råder vi over to flexografiske trykmaskiner.",
+    "features": [
+      "4-farvers flexografisk trykmaskine",
+      "6-farvers flexografisk trykmaskine"
+    ],
+    "items": [
+      {
+        "title": "4-farvers flexografisk trykmaskine",
+        "lists": [
+          {
+            "title": "Parametre for overprint",
+            "list": ["max bredde: 670 mm", "max rapport: 950 mm"]
+          },
+          {
+            "title": "Tryklayout",
+            "list": [
+              "3 farver ovenpå + 1 farve bagpå",
+              "2 farver ovenpå + 2 farver bagpå",
+              "1 farve ovenpå + 3 farver bagpå"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6-farvers flexografisk trykmaskine",
+        "lists": [
+          {
+            "title": "Parametre for overprint",
+            "list": ["max bredde 1 200 mm", "max rapport 1 000 mm"]
+          },
+          {
+            "title": "Tryklayout",
+            "list": ["6 farver ovenpå + 6 farver bagpå"]
+          }
+        ]
+      }
+    ]
+  },
+  "Ldpe-page": {
+    "title": "Emballager af LDPE",
+    "desc": "De af os fremstillede foliesækker og slangefolier til både manuel og automatisk indpakning kan have sidefoldninger, de kan også være forsynet med en skridsikker prægning og perforering. Efter kundens ønske kan emballager have forskellige tilsætninger til forbedring af deres brugsegenskaber, dvs. glidnings- og antiblokeringsegenskaber, antistatiske egenskaber samt UV-stabilisatorer. Vi fremstiller også foliesækker med håndtag (på 3 fingre).",
+    "items": [
+      {
+        "title": "Foliesække",
+        "list": [
+          "Minimal bredde: 220 mm, minimal tykkelse: 20 µm",
+          "Option: perforering, håndtag på 3 fingre"
+        ]
+      },
+      {
+        "title": "Foliesække med sidefoldning",
+        "list": [
+          "Minimal bredde: 220 mm, minimal tykkelse: 20 µm",
+          "Option: skridsikker prægning fra 400 millimeter, perforering, håndtag på 3 fingre"
+        ]
+      },
+      {
+        "title": "Bånd",
+        "list": [
+          "Minimal bredde: 220 mm, minimal tykkelse: 20 µm",
+          "Option: perforering"
+        ]
+      },
+      {
+        "title": "Slangefolie",
+        "list": [
+          "Minimal bredde: 220 mm, minimal tykkelse: 20 µm",
+          "Option: perforering"
+        ]
+      },
+      {
+        "title": "Slangefolie med overlapning",
+        "list": [
+          "Minimal bredde: 220 mm, minimal tykkelse: 20 µm",
+          "Option: skridsikker prægning fra 400 millimeter, perforering"
+        ]
+      }
+    ],
+    "not-found": "Fandt du ikke noget her?",
+    "contact-us": "Kontakt os"
   }
 }

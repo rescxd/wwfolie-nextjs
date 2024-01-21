@@ -1,6 +1,7 @@
 {
   "Global": {
-    "learn-more": "Erfahren Sie mehr"
+    "learn-more": "Erfahren Sie mehr",
+    "make-order": "Bestellung aufgeben"
   },
   "Hero": {
     "years-of-experience": " Jahre <br/> Erfahrung ",
@@ -62,5 +63,85 @@
     "description": "W&W s.c. ist ein Team von Fachleuten <br/> die Ihnen die beste Qualität <br/> der von Ihnen gewählten Dienstleistungen liefern werden.",
     "company-data": "Firmendaten",
     "page-made-by": "Seite erstellt von: "
+  },
+  "Flexographic-page": {
+    "title": "Flexodruck",
+    "desc": "Im Rahmen unserer Geschäftstätigkeit verfügen wir über zwei Flexodruckmaschinen.",
+    "features": ["4-Farben-Flexodruckmaschine", "6-Farben-Flexodruckmaschine"],
+    "items": [
+      {
+        "title": "4-Farben-Flexodruckmaschine",
+        "lists": [
+          {
+            "title": "Druckparameter",
+            "list": ["Höchstbreite 670 mm", "Rapport max. 950 mm"]
+          },
+          {
+            "title": "Druckformat",
+            "list": [
+              "3 Farben vorderseitig + 1 Farbe rückseitig",
+              "2 Farben vorderseitig + 2 Farben rückseitig",
+              "1 Farbe vorderseitig + 3 Farben rückseitig"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6-Farben-Flexodruckmaschine",
+        "lists": [
+          {
+            "title": "Druckparameter",
+            "list": ["Höchstbreite 1 200 mm", "Rapport max. 1 000 mm"]
+          },
+          {
+            "title": "Druckformat",
+            "list": ["6 Farben vorderseitig + 6 Farben rückseitig"]
+          }
+        ]
+      }
+    ]
+  },
+  "Ldpe-page": {
+    "title": "LDPE-Verpackungen",
+    "desc": "Die von uns hergestellten Folienbeutel und -schläuche für manuelles sowie automatisches Verpacken können Seitenfalten haben sowie mit rutschfester Prägung und Perforation versehen sein. Nach Kundenwunsch können Verpackungen mit verschiedenen Zusätzen (gleitfähig, antiblock, antistatisch und UV-Stabilisatoren) ausgestattet werden, die ihre Nutzeigenschaften verbessern. Wir stellen auch Folienbeutel mit Handgriff (für 3 Finger) her.",
+    "items": [
+      {
+        "title": "Folienbeutel",
+        "list": [
+          "Mindestbreite 220 mm, Mindeststärke 20 µm",
+          "Optional: Perforation, Handgriff für 3 Finger"
+        ]
+      },
+      {
+        "title": "Folienbeutel mit Seitenfalte",
+        "list": [
+          "Mindestbreite 220 mm, Mindeststärke 20 µm",
+          "Optional: rutschfeste Prägung bis zu 400 mm, Perforation, Handgriff für 3 Finger"
+        ]
+      },
+      {
+        "title": "Band",
+        "list": [
+          "Mindestbreite 220 mm, Mindeststärke 20 µm",
+          "Optional: Perforation"
+        ]
+      },
+      {
+        "title": "Folienschlauch",
+        "list": [
+          "Mindestbreite 220 mm, Mindeststärke 20 µm",
+          "Optional: Perforation"
+        ]
+      },
+      {
+        "title": "Folienschlauch mit Falte",
+        "list": [
+          "Mindestbreite 220 mm, Mindeststärke 20 µm",
+          "Optional: rutschfeste Prägung bis zu 400 mm, Perforation"
+        ]
+      }
+    ],
+    "not-found": "Haben Sie hier nichts gefunden?",
+    "contact-us": "Kontaktieren Sie uns"
   }
 }

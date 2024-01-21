@@ -1,6 +1,7 @@
 {
   "Global": {
-    "learn-more": "Learn more"
+    "learn-more": "Learn more",
+    "make-order": "Make an order"
   },
   "Hero": {
     "years-of-experience": " Years of <br/> Experience ",
@@ -62,5 +63,88 @@
     "description": "W&W s.c. is a team of professionals <br/> who will deliver the best quality <br/> of the services you choose.",
     "company-data": "Company data",
     "page-made-by": "Page created by: "
+  },
+  "Flexographic-page": {
+    "title": "Flexographic printing",
+    "desc": "As part of our activity, we have two flexographic printers.",
+    "features": [
+      "4-colour flexographic printer",
+      "6-colour flexographic printer"
+    ],
+    "items": [
+      {
+        "title": "4-colour flexographic printer",
+        "lists": [
+          {
+            "title": "Printing parameters",
+            "list": ["max width 670 mm", "max report 950 mm"]
+          },
+          {
+            "title": "Printing layout",
+            "list": [
+              "3 front colours + 1 back colour",
+              "2 front colours + 2 back colours",
+              "1 front colours + 3 back colours"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6-colour flexographic printer",
+        "lists": [
+          {
+            "title": "Printing parameters",
+            "list": ["max width 1 200 mm", "max report 1 000 mm"]
+          },
+          {
+            "title": "Printing layout",
+            "list": ["6 front colours + 6 back colours"]
+          }
+        ]
+      }
+    ]
+  },
+  "Ldpe-page": {
+    "title": "LDPE packaging",
+    "desc": "The bags and foil sleeves for manual and automatic packaging that we manufacture may have side folds and be equipped with an anti-slip knurl and perforation. At the customer's request, the packages may contain various additives improving their functional properties, i.e. slip, anti-block, anti-static and UV stabilisers. We also produce foil bags with a holder (for 3 fingers).",
+    "items": [
+      {
+        "title": "Foil bag",
+        "list": [
+          "Minimal: width 220 mm, thickness 20 µm",
+          "Optional: perforation, holder for 3 fingers"
+        ]
+      },
+      {
+        "title": "Foil bag with a side fold",
+        "list": [
+          "Minimal: width 220 mm, thickness 20 µm",
+          "Optional: non-slip knurl from 400 millimetres, perforation, holder for 3 fingers"
+        ]
+      },
+      {
+        "title": "Tape",
+        "list": [
+          "Minimal: width 220 mm, thickness 20 µm",
+          "Optional: perforation"
+        ]
+      },
+      {
+        "title": "Foil sleeve",
+        "list": [
+          "Minimal: width 220 mm, thickness 20 µm",
+          "Optional: perforation"
+        ]
+      },
+      {
+        "title": "Foil sleeve with a fold",
+        "list": [
+          "Minimal: width 220 mm, thickness 20 µm",
+          "Optional: non-slip knurl from 400 millimetres, perforation"
+        ]
+      }
+    ],
+    "not-found": "Didn't find what you were looking for?",
+    "contact-us": "Contact us"
   }
 }

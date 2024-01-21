@@ -1,6 +1,7 @@
 {
   "Global": {
-    "learn-more": "Lär dig mer"
+    "learn-more": "Lär dig mer",
+    "make-order": "Lägg din beställning"
   },
   "Hero": {
     "years-of-experience": " Års <br/> Erfarenhet ",
@@ -62,5 +63,88 @@
     "description": "W&W s.c. är ett team av professionella <br/> som kommer leverera den bästa kvaliteten <br/> av de tjänster du väljer.",
     "company-data": "Företagsdata",
     "page-made-by": "Sidan skapad av: "
+  },
+  "Flexographic-page": {
+    "title": "Flexografiskt tryck",
+    "desc": "Som en del av vår verksamhet har vi två flexografiska skrivare.",
+    "features": [
+      "4-färgs flexografisk skrivare",
+      "6-färgs flexografisk skrivare"
+    ],
+    "items": [
+      {
+        "title": "4-färgs flexografisk skrivare",
+        "lists": [
+          {
+            "title": "Trycksparametrar",
+            "list": ["max bredd 670 mm", "max raport 950 mm"]
+          },
+          {
+            "title": "Tryck i layout",
+            "list": [
+              "3 färger på framsidan + 1 färg på baksidan",
+              "2 färger på framsidan + 2 färger på baksidan",
+              "1 färg på framsidan + 3 färger på baksidan"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6-färgs flexografisk skrivare",
+        "lists": [
+          {
+            "title": "Trycksparametrar",
+            "list": ["max bredd 1 200 mm", "max raport 1 000 mm"]
+          },
+          {
+            "title": "Tryck i layout",
+            "list": ["6 färger på framsidan + 6 färger på baksidan"]
+          }
+        ]
+      }
+    ]
+  },
+  "Ldpe-page": {
+    "title": "LDPE-förpackningar",
+    "desc": "Påsar och folieslangar för manuell och automatisk förpackning, som vi tillverkar, kan ha sidoveck och vara försedda med. antihalk-lättring och perforering. På kundens begäran kan förpackningar innehålla olika tillsatser som förbättrar deras funktionella egenskaper, dvs. glid-, antiblock-, antistatiska och UV-stabilisatorer. Vi tillverkar också foliepåsar med handtag (för 3 fingrar).",
+    "items": [
+      {
+        "title": "Foliepåse",
+        "list": [
+          "Minimum: bredd 220 mm, tjocklek 20 µm",
+          "Tillval: perforering, handtag för tre fingrar"
+        ]
+      },
+      {
+        "title": "Foliepåse med sidoveck",
+        "list": [
+          "Minimum: bredd 220 mm, tjocklek 20 µm",
+          "Tillval: antihalk-lättring från 400 millimeter, perforering, handtag för tre fingrar"
+        ]
+      },
+      {
+        "title": "Band",
+        "list": [
+          "Minimum: bredd 220 mm, tjocklek 20 µm",
+          "Tillval: perforering"
+        ]
+      },
+      {
+        "title": "Folieslang",
+        "list": [
+          "Minimum: bredd 220 mm, tjocklek 20 µm",
+          "Tillval: perforering"
+        ]
+      },
+      {
+        "title": "Folieslang med överlappning",
+        "list": [
+          "Minimum: bredd 220 mm, tjocklek 20 µm",
+          "Tillval: antihalk-lättring från 400 millimeter, perforering"
+        ]
+      }
+    ],
+    "not-found": "Hittade inte det du letade efter?",
+    "contact-us": "Kontakta oss"
   }
 }

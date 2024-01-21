@@ -75,7 +75,7 @@ const OurHeadquarters: React.FC = () => {
               language="pl"
               style="width: 100%; height: 100%; border-radius: 16px;"
               loading="lazy"
-              q="Centrum Ogrodnicze Magnolia Izabela Ficner"
+              q="Lubieszów 107, 67-100 Nowa Sól"
             />
           </div>
         </div>

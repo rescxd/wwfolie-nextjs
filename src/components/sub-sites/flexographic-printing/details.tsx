@@ -1,36 +1,16 @@
+import { useTranslations } from "next-intl";
+
+type Item = {
+  title: string;
+  lists: {
+    title: string;
+    list: string[];
+  }[];
+};
+
 const Details: React.FC = () => {
-  const items = [
-    {
-      title: "Drukarka fleksograficzna 4-kolorowa",
-      lists: [
-        {
-          title: "Parametry nadruku",
-          list: ["nadruk max szerokość 670 mm", "max raport 950 mm"],
-        },
-        {
-          title: "Druk w układzie",
-          list: [
-            "3 kolory z przodu + 1 kolor z tyłu",
-            "2 kolory z przodu + 2 kolory z tyłu",
-            "1 kolor z przodu + 3 kolory z tyłu",
-          ],
-        },
-      ],
-    },
-    {
-      title: "Drukarka fleksograficzna 6-kolorowa",
-      lists: [
-        {
-          title: "Parametry nadruku",
-          list: ["nadruk max szerokość 1200 mm", "max raport 1000 mm"],
-        },
-        {
-          title: "Druk w układzie",
-          list: ["6 kolorów z przodu + 6 kolorów z tyłu"],
-        },
-      ],
-    },
-  ];
+  const t = useTranslations("Flexographic-page");
+  const items: Item[] = t.raw("items") || [];
 
   return (
     <section id="details">
