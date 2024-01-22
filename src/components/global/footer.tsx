@@ -21,17 +21,17 @@ const Footer: React.FC = () => {
                 alt="wwfolie logo"
                 className="h-11 w-auto -translate-y-1 brightness-0 invert filter"
               />
-              <span className="font-semibold">W & W s.c.</span>
+              <span className="text-2xl font-semibold">W & W s.c.</span>
             </div>
             <p
-              className="mb-6 text-center text-white/50 lg:text-left"
+              className="mb-6 text-center text-[15px] text-white/50 md:text-base lg:text-left"
               dangerouslySetInnerHTML={{
                 __html: footerTranslation("description"),
               }}
             />
           </div>
-          <div className="flex flex-col items-center pt-16 text-center lg:col-span-2 lg:block lg:pt-0 lg:text-left">
-            <h2 className="mb-4 text-lg">W&W s.c.</h2>
+          <div className="flex flex-col items-center pt-16 text-center text-[15px] md:text-base lg:col-span-2 lg:block lg:pt-0 lg:text-left">
+            <h2 className="mb-4 text-[20px] font-semibold">W&W s.c.</h2>
             <ul className="space-y-2 text-white/50">
               <li>
                 <Link href="/#about-us">{navbarTranslation("about-us")}</Link>
@@ -44,8 +44,8 @@ const Footer: React.FC = () => {
               </li>
             </ul>
           </div>
-          <div className="flex flex-col items-center pt-16 text-center lg:col-span-2 lg:block lg:pt-0 lg:text-left">
-            <h2 className="mb-4 text-lg">
+          <div className="flex flex-col items-center pt-16 text-center text-[15px] md:text-base lg:col-span-2 lg:block lg:pt-0 lg:text-left">
+            <h2 className="mb-4 text-[20px] font-semibold">
               {footerTranslation("company-data")}
             </h2>
             <ul className="space-y-2 text-white/50">
@@ -56,8 +56,10 @@ const Footer: React.FC = () => {
               <li>REGON: 093175939</li>
             </ul>
           </div>
-          <div className="flex flex-col items-center pt-16 text-center lg:col-span-2 lg:block lg:pt-0 lg:text-left">
-            <h2 className="mb-4 text-lg">{navbarTranslation("contact")}</h2>
+          <div className="flex flex-col items-center pt-16 text-center text-[15px] md:text-base lg:col-span-4 lg:block lg:pt-0 lg:text-left xl:col-span-2">
+            <h2 className="mb-4 text-[20px] font-semibold">
+              {navbarTranslation("contact")}
+            </h2>
             <ul className="space-y-2 text-white/50">
               <li>
                 <a href="mailto: kontakt@opakowaniaww.pl">

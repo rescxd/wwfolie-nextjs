@@ -49,14 +49,14 @@ const Hero: React.FC = () => {
     <section id="home" className="min-h-screen bg-[#F7F7F7]">
       <div className="container mx-auto h-full px-8 pb-24 pt-48 lg:pt-56">
         <div className="grid items-center gap-[100px] lg:grid-cols-2">
-          <div className="grid place-items-center text-center md:block md:text-left">
+          <div className="grid place-items-center text-center lg:block lg:text-left">
             <h1
               dangerouslySetInnerHTML={{
                 __html: heroTranslations("title"),
               }}
-              className="w-full text-[35px] font-semibold leading-[52px] text-[#1C1C1C] md:text-4xl md:leading-[78px] lg:text-6xl lg:leading-[78px]"
+              className="w-full text-[35px] font-semibold leading-[52px] text-[#1C1C1C] md:text-4xl md:leading-[56px] lg:text-6xl lg:leading-[78px]"
             />
-            <p className="mt-12 text-[15px] font-medium leading-7 text-[#1C1C1C]/80 lg:text-[18px] lg:leading-8">
+            <p className="mt-12 text-[15px] font-medium leading-7 text-[#1C1C1C]/80 md:text-base lg:text-[18px] lg:leading-8">
               {heroTranslations("subtitle")}
             </p>
 
