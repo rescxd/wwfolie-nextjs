@@ -2,7 +2,7 @@
 
 import SendEmail from "@/actions/contact";
 import { contactSchema } from "@/lib/contact-schema";
-import { zodResolver } from "@hookform/resolvers/zod";
+import { useTranslations } from "next-intl";
 import { useState, useTransition } from "react";
 import { SubmitHandler, useForm } from "react-hook-form";
 
@@ -14,6 +14,9 @@ type Inputs = z.infer<typeof contactSchema>;
 
 const ContactForm: React.FC = () => {
   const turnstile = useTurnstile();
+
+  const t = useTranslations("Contact-page");
+
   const [isPending, setIsPending] = useTransition();
   const [sendEmail, setSendEmail] = useState<null | {
     message: string;
@@ -25,9 +28,7 @@ const ContactForm: React.FC = () => {
     handleSubmit,
     reset,
     formState: { errors },
-  } = useForm<Inputs>({
-    resolver: zodResolver(contactSchema),
-  });
+  } = useForm<Inputs>();
 
   const onSubmit: SubmitHandler<Inputs> = async (data) => {
     setIsPending(() => {
@@ -35,20 +36,20 @@ const ContactForm: React.FC = () => {
         .then((sendEmail) => {
           if (sendEmail) {
             setSendEmail({
-              message: "Wiadomość została wysłana",
+              message: t("success-sent"),
               success: true,
             });
             reset();
           } else {
             setSendEmail({
-              message: "Wystąpił błąd podczas wysyłania wiadomości",
+              message: t("error-sent"),
               success: false,
             });
           }
         })
         .catch((error) => {
           setSendEmail({
-            message: "Wystąpił błąd podczas wysyłania wiadomości",
+            message: t("error-sent"),
             success: false,
           });
           turnstile.reset();
@@ -66,83 +67,129 @@ const ContactForm: React.FC = () => {
     >
       <div className="grid gap-[15px]">
         <input
-          {...register("name")}
+          {...register("name", {
+            required: t("name-and-surname-required"),
+            maxLength: {
+              value: 64,
+              message: t("name-and-surname-max"),
+            },
+            minLength: {
+              value: 4,
+              message: t("name-and-surname-min"),
+            },
+          })}
           type="text"
           id="fullName"
-          placeholder="Imię i nazwisko"
+          placeholder={t("name-and-surname")}
           className={`mt-2 block w-full rounded-[5px] border border-[#1C1C1C]/20 placeholder:text-sm placeholder:font-medium placeholder:text-[#1C1C1C]/70 placeholder:lg:text-base ${errors.name ? "border-[#FF2626] text-[#FF2626]" : ""} p-5 lg:p-7`}
         />
         {errors.name && (
-          <span className="text-xs text-red-500">{errors.name.message}</span>
+          <span className="text-xs text-red-500 lg:text-sm">
+            {errors.name.message}
+          </span>
         )}
         <input
-          {...register("email")}
+          {...register("email", {
+            required: t("email-required"),
+            maxLength: {
+              value: 64,
+              message: t("email-max"),
+            },
+            minLength: {
+              value: 4,
+              message: t("email-min"),
+            },
+            pattern: {
+              value: /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/,
+              message: t("email-invalid"),
+            },
+          })}
           type="email"
           id="email"
-          placeholder="E-mail"
+          placeholder={t("email")}
           className={`mt-2 block w-full rounded-[5px] border border-[#1C1C1C]/20 placeholder:text-sm placeholder:font-medium placeholder:text-[#1C1C1C]/70 placeholder:lg:text-base ${errors.email ? "border-[#FF2626] text-[#FF2626]" : ""} p-5 lg:p-7`}
         />
         {errors.email && (
-          <span className="text-xs text-red-500">{errors.email.message}</span>
+          <span className="text-xs text-red-500 lg:text-sm">
+            {errors.email.message}
+          </span>
         )}
         <input
-          {...register("phoneNumber")}
+          {...register("phoneNumber", {
+            pattern: {
+              value: /^(\+[0-9]{1,3})? ?[0-9]{3} ?[0-9]{3} ?[0-9]{3}$/,
+              message: t("phone-number-invalid"),
+            },
+          })}
           type="tel"
           id="phoneNumber"
-          placeholder="Numer telefonu (opcjonalnie)"
+          placeholder={t("phone")}
           className={`mt-2 block w-full rounded-[5px] border border-[#1C1C1C]/20 placeholder:text-sm placeholder:font-medium placeholder:text-[#1C1C1C]/70 placeholder:lg:text-base ${errors.phoneNumber ? "border-[#FF2626] text-[#FF2626]" : ""} p-5 lg:p-7`}
         />
         {errors.phoneNumber && (
-          <span className="text-xs text-red-500">
+          <span className="text-xs text-red-500 lg:text-sm">
             {errors.phoneNumber.message}
           </span>
         )}
         <input
-          {...register("topic")}
+          {...register("topic", {
+            required: t("topic-required"),
+            maxLength: {
+              value: 128,
+              message: t("topic-max"),
+            },
+            minLength: {
+              value: 8,
+              message: t("topic-min"),
+            },
+          })}
           type="text"
           id="topic"
-          placeholder="Temat"
+          placeholder={t("topic")}
           className={`mt-2 block w-full rounded-[5px] border border-[#1C1C1C]/20 placeholder:text-sm placeholder:font-medium placeholder:text-[#1C1C1C]/70 placeholder:lg:text-base ${errors.topic ? "border-[#FF2626] text-[#FF2626]" : ""} p-5 lg:p-7`}
         />
         {errors.topic && (
-          <span className="text-xs text-red-500">{errors.topic.message}</span>
+          <span className="text-xs text-red-500 lg:text-sm">
+            {errors.topic.message}
+          </span>
         )}
         <textarea
           {...register("message", {
-            required: "Wiadomość jest wymagana",
+            required: t("message-required"),
             maxLength: {
               value: 512,
-              message: "Wiadomość nie może przekraczać 512 znaków",
+              message: t("message-max"),
             },
             minLength: {
               value: 16,
-              message: "Wiadomość musi zawierać co najmniej 16 znaków",
+              message: t("message-min"),
             },
           })}
           id="message"
-          placeholder="Wiadomość"
+          placeholder={t("message")}
           className={`mt-2 block w-full rounded-[5px] border border-[#1C1C1C]/20 placeholder:text-sm placeholder:font-medium placeholder:text-[#1C1C1C]/70 placeholder:lg:text-base ${errors.message ? "border-[#FF2626] text-[#FF2626]" : ""} p-5 lg:p-7`}
         />
         {errors.message && (
-          <span className="text-xs text-red-500">{errors.message.message}</span>
+          <span className="text-xs text-red-500 lg:text-sm">
+            {errors.message.message}
+          </span>
         )}
         <div className="inline-flex items-start">
           <input
-            {...register("checkbox")}
+            {...register("checkbox", {
+              required: t("privacy-policy-required"),
+            })}
             type="checkbox"
             id="checkbox"
             className="mt-1 h-4 w-4"
           />
           <p className="medium ml-2 text-xs leading-5 text-[#1C1C1C]/50 lg:text-sm">
-            Wypełniając i przesyłając formularz niniejszym wyraża Pan/Pani zgodę
-            na przetwarzanie swoich danych osobowych przez W&W Folie jako
-            administratora danych osobowych oraz akceptuje Pan/Pani regulamin
-            zawarty na stronie www.
+            {t("privacy-policy")}
           </p>
         </div>
 
         {errors.checkbox && (
-          <span className="text-xs text-red-500">
+          <span className="text-xs text-red-500 lg:text-sm">
             {errors.checkbox.message}
           </span>
         )}
@@ -179,7 +226,7 @@ const ContactForm: React.FC = () => {
               />
             </svg>
           ) : (
-            <span>Wyślij wiadomość</span>
+            <span>{t("send")}</span>
           )}
         </button>
       </div>
