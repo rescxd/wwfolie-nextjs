@@ -8,7 +8,7 @@
     "satisfied-clients": "Satisfied <br/> Clients",
     "completed-packages": "Completed <br/> Packages",
     "title": "Best quality <br/> packaging in your area",
-    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
+    "subtitle": "We are a leader in the production of foil packaging. We offer the best solutions in accordance with the highest industry standards.",
     "choose-offer": "Choose an offer"
   },
   "Navbar": {
@@ -28,18 +28,30 @@
     "clients-opinions": "Client opinions"
   },
   "What-we-can-offer": {
-    "title": "Check out what <br/> we can offer you",
-    "ldpe-packaging": "LDPE Packaging",
-    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "title": "Check out what we can offer you",
     "i-choose-this-offer": "I choose this offer",
-    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-printing": "Flexographic Printing",
-    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
-    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+    "offers": [
+      {
+        "title": "LDPE Packaging",
+        "description": "Flexible, durable, and moisture-resistant LDPE packaging ensures product safety.",
+        "link": "/ldpe-packaging",
+        "moreInfo": [
+          "Excellent flexibility for safe and effective packaging of various products",
+          "Resistant to moisture and many chemicals",
+          "Environmentally friendly as they can be easily recycled"
+        ]
+      },
+      {
+        "title": "Flexographic Printing",
+        "description": "Fast and precise flexographic printing offers high-quality presentation and flexibility in packaging materials.",
+        "link": "/flexographic-printing",
+        "moreInfo": [
+          "Provides excellent print quality for precise and aesthetic graphic presentation",
+          "Fast printing process, resulting in packaging production efficiency",
+          "Flexible in terms of choice of packaging materials"
+        ]
+      }
+    ]
   },
   "Ours-products": {
     "do-you-have-a-question": "Do you have a question?",
@@ -51,19 +63,50 @@
     "loose-materials": "Loose Materials"
   },
   "Ours-clients": {
-    "title": "Check what our clients <br/> are saying about us",
-    "flexographic": "Flexographic",
-    "ldpe": "LDPE"
+    "title": "Check out what our <br/> clients say about us",
+    "opinions": [
+      {
+        "name": "John Doe",
+        "company": "Flexographic",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "John Doe",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "John Doe",
+        "company": "Flexographic",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "John Doe",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "John Doe",
+        "company": "Flexographic",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "John Doe",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      }
+    ]
   },
   "Our-headquarters": {
     "title": "Here is our headquarters, welcome!",
-    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+    "subtitle": "Visit us to discuss project details. We warmly invite you to explore our offer."
   },
   "Footer": {
     "description": "W&W s.c. is a team of professionals <br/> who will deliver the best quality <br/> of the services you choose.",
     "company-data": "Company data",
     "page-made-by": "Page created by: "
   },
+
   "Flexographic-page": {
     "title": "Flexographic printing",
     "desc": "As part of our activity, we have two flexographic printers.",

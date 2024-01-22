@@ -63,7 +63,7 @@ const OursProducts: React.FC = () => {
       <section className="container mx-auto h-full px-8 pt-36">
         <div className="grid-cols-2 items-center lg:grid">
           <div className="hidden justify-start lg:flex">
-            <Link href="/contact-us" className="inline-flex items-center">
+            <Link href="/contact-us" className="group inline-flex items-center">
               <span className="mr-6 text-[18px] font-semibold text-[#1C1C1C]/80">
                 {oursProductsTranslations("do-you-have-a-question")}
               </span>
@@ -74,7 +74,13 @@ const OursProducts: React.FC = () => {
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
               >
-                <circle cx="20.5" cy="20.5" r="20.5" fill="#0066A8" />
+                <circle
+                  cx="20.5"
+                  cy="20.5"
+                  r="20.5"
+                  fill="#0066A8"
+                  className="transition-all group-hover:fill-[#2C89C4] group-active:fill-[#005287]"
+                />
                 <path
                   d="M26.9986 16.0526C27.0276 15.501 26.6041 15.0304 26.0526 15.0014L17.065 14.5284C16.5135 14.4993 16.0428 14.9229 16.0138 15.4744C15.9848 16.0259 16.4084 16.4966 16.9599 16.5256L24.9488 16.9461L24.5284 24.935C24.4993 25.4865 24.9229 25.9572 25.4744 25.9862C26.0259 26.0152 26.4966 25.5916 26.5256 25.0401L26.9986 16.0526ZM16.669 25.7433L26.669 16.7433L25.331 15.2567L15.331 24.2567L16.669 25.7433Z"
                   fill="white"

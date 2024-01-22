@@ -8,14 +8,26 @@ import {
 } from "@/components/ui/carousel";
 import avatar from "@/media/clients/avatar.png";
 import { useTranslations } from "next-intl";
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import { useEffect, useState } from "react";
+
+type rawOpinion = {
+  name: string;
+  company: string;
+  opinion: string;
+};
+
+type Opinion = {
+  avatar: StaticImageData;
+} & rawOpinion;
 
 const ClientOpinions: React.FC = () => {
   const [api, setApi] = useState<CarouselApi>();
   const [current, setCurrent] = useState(0);
 
   const oursClientsTranslation = useTranslations("Ours-clients");
+  const rawOpinions: rawOpinion[] =
+    oursClientsTranslation.raw("opinions") || [];
 
   useEffect(() => {
     if (!api) {
@@ -27,48 +39,30 @@ const ClientOpinions: React.FC = () => {
     });
   }, [api]);
 
-  const opinions = [
+  const opinions: Opinion[] = [
     {
-      avatar: avatar,
-      name: "Adam Ciechorski",
-      company: oursClientsTranslation("flexographic"),
-      opinion:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit.",
+      avatar,
+      ...rawOpinions[0],
     },
     {
-      avatar: avatar,
-      name: "Adam Ciechorski",
-      company: oursClientsTranslation("ldpe"),
-      opinion:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit.",
+      avatar,
+      ...rawOpinions[1],
     },
     {
-      avatar: avatar,
-      name: "Adam Ciechorski",
-      company: oursClientsTranslation("flexographic"),
-      opinion:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit.",
+      avatar,
+      ...rawOpinions[2],
     },
     {
-      avatar: avatar,
-      name: "Adam Ciechorski",
-      company: oursClientsTranslation("flexographic"),
-      opinion:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit.",
+      avatar,
+      ...rawOpinions[3],
     },
     {
-      avatar: avatar,
-      name: "Adam Ciechorski",
-      company: oursClientsTranslation("ldpe"),
-      opinion:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit.",
+      avatar,
+      ...rawOpinions[4],
     },
     {
-      avatar: avatar,
-      name: "Adam Ciechorski",
-      company: oursClientsTranslation("ldpe"),
-      opinion:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit.",
+      avatar,
+      ...rawOpinions[5],
     },
   ];
 
@@ -92,6 +86,7 @@ const ClientOpinions: React.FC = () => {
                     api.scrollPrev();
                   }
                 }}
+                className="group"
               >
                 <svg
                   width="41"
@@ -99,6 +94,7 @@ const ClientOpinions: React.FC = () => {
                   viewBox="0 0 41 41"
                   fill="none"
                   xmlns="http://www.w3.org/2000/svg"
+                  className="transition-all group-hover:fill-[#1C1C1C]/10"
                 >
                   <circle
                     cx="20.5"
@@ -107,11 +103,13 @@ const ClientOpinions: React.FC = () => {
                     stroke="#1C1C1C"
                     strokeOpacity="0.2"
                     strokeWidth="1.5"
+                    className="transition-all group-active:stroke-[#1C1C1C]/50"
                   />
                   <path
                     d="M11.137 18.8827C10.7465 19.2733 10.7465 19.9064 11.137 20.297L17.501 26.6609C17.8915 27.0514 18.5247 27.0514 18.9152 26.6609C19.3057 26.2704 19.3057 25.6372 18.9152 25.2467L13.2584 19.5898L18.9152 13.933C19.3057 13.5425 19.3057 12.9093 18.9152 12.5188C18.5247 12.1283 17.8915 12.1283 17.501 12.5188L11.137 18.8827ZM28.2441 18.5898L11.8441 18.5898V20.5898L28.2441 20.5898V18.5898Z"
                     fill="#1C1C1C"
                     fillOpacity="0.5"
+                    className="transition-all group-hover:fill-[#1C1C1C]/70 group-active:fill-[#1C1C1C]/85"
                   />
                 </svg>
               </button>
@@ -122,6 +120,7 @@ const ClientOpinions: React.FC = () => {
                     api.scrollNext();
                   }
                 }}
+                className="group"
               >
                 <svg
                   width="41"
@@ -129,6 +128,7 @@ const ClientOpinions: React.FC = () => {
                   viewBox="0 0 41 41"
                   fill="none"
                   xmlns="http://www.w3.org/2000/svg"
+                  className="transition-all group-hover:fill-[#1C1C1C]/10"
                 >
                   <circle
                     cx="20.5"
@@ -138,11 +138,13 @@ const ClientOpinions: React.FC = () => {
                     stroke="#1C1C1C"
                     strokeOpacity="0.2"
                     strokeWidth="1.5"
+                    className="transition-all group-active:stroke-[#1C1C1C]/50"
                   />
                   <path
                     d="M28.9519 20.297C29.3424 19.9064 29.3424 19.2733 28.9519 18.8827L22.5879 12.5188C22.1974 12.1283 21.5642 12.1283 21.1737 12.5188C20.7832 12.9093 20.7832 13.5425 21.1737 13.933L26.8305 19.5898L21.1737 25.2467C20.7832 25.6372 20.7832 26.2704 21.1737 26.6609C21.5642 27.0514 22.1974 27.0514 22.5879 26.6609L28.9519 20.297ZM12.7559 20.5898L28.2447 20.5898L28.2447 18.5898L12.7559 18.5898L12.7559 20.5898Z"
                     fill="#1C1C1C"
                     fillOpacity="0.5"
+                    className="transition-all group-hover:fill-[#1C1C1C]/70 group-active:fill-[#1C1C1C]/85"
                   />
                 </svg>
               </button>

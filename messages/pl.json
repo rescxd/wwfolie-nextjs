@@ -8,7 +8,7 @@
     "satisfied-clients": "Zadowolonych <br/> Klientów",
     "completed-packages": "Wykonanych <br/> Opakowań",
     "title": "Najlepszej jakości <br/> opakowania foliowe <br/> w Twojej okolicy",
-    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
+    "subtitle": "Jesteśmy liderem w produkcji opakowań foliowych. Oferujemy najlepsze rozwiązania zgodne z najwyższymi standardami branżowymi.",
     "choose-offer": "Wybierz ofertę"
   },
   "Navbar": {
@@ -29,17 +29,29 @@
   },
   "What-we-can-offer": {
     "title": "Sprawdź, co możemy <br/> Ci zaoferować",
-    "ldpe-packaging": "Opakowania LDPE",
-    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
     "i-choose-this-offer": "Wybieram tę ofertę",
-    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-printing": "Nadruk fleksograficzny",
-    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
-    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+    "offers": [
+      {
+        "title": "Opakowania LDPE",
+        "description": "Elastyczne, wytrzymałe i odporne na wilgoć opakowania LDPE zapewniają bezpieczeństwo produktów.",
+        "link": "/ldpe-packaging",
+        "moreInfo": [
+          "Doskonała elastyczność, co pozwala na bezpieczne i skuteczne pakowanie różnorodnych produktów",
+          "Opakowania są odporne na działanie wilgoci i wielu substancji chemicznych",
+          "Przyjazne dla środowiska, ponieważ można je łatwo poddać procesowi recyklingu"
+        ]
+      },
+      {
+        "title": "Nadruk fleksograficzny",
+        "description": "Szybki, precyzyjny nadruk fleksograficzny oferuje wysoką jakość prezentacji i elastyczność w materiałach opakowaniowych.",
+        "link": "/flexographic-printing",
+        "moreInfo": [
+          "Zapewnia doskonałą jakość druku, co umożliwia precyzyjne i estetyczne prezentowanie grafiki",
+          "Szybki proces druku, co przekłada się na efektywność produkcji opakowań",
+          "Elastyczny pod względem wyboru materiałów opakowaniowych"
+        ]
+      }
+    ]
   },
   "Ours-products": {
     "do-you-have-a-question": "Masz pytanie?",
@@ -52,18 +64,49 @@
   },
   "Ours-clients": {
     "title": "Sprawdź co mówią o <br/> nas nasi klienci",
-    "flexographic": "Fleksodruk",
-    "ldpe": "LDPE"
+    "opinions": [
+      {
+        "name": "Jan Kowalski",
+        "company": "Fleksodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Fleksodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Fleksodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      }
+    ]
   },
   "Our-headquarters": {
     "title": "Tu znajduje się nasza <br/> siedziba, zapraszamy!",
-    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+    "subtitle": "Odwiedź nas, by omówić szczegóły projektu. Serdecznie zapraszamy do poznania naszej oferty."
   },
   "Footer": {
     "description": "W&W s.c. to zespół profesjonalistów, <br/> którzy dostarczą Ci najlepszą jakość <br/> wybranych przez Ciebie usług.",
     "company-data": "Dane firmy",
     "page-made-by": "Strona wykonana przez: "
   },
+
   "Flexographic-page": {
     "title": "Nadruk fleksograficzny",
     "desc": "W ramach prowadzonej działalności posiadamy dwie drukarki fleksograficzne.",

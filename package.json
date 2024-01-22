@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "obfuscate-build": "next-css-obfuscator",
-    "build": "next build && npm run obfuscate-build",
+    "build": "next build",
     "start": "next start",
     "lint": "next lint"
   },

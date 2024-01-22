@@ -83,7 +83,7 @@ const Navbar: React.FC = () => {
             {navbarLinks.map((link, index) => (
               <li
                 key={index}
-                className={`font-medium transition-all ${currentPath == link.href ? "text-[#0066A8]" : "text-[#1C1C1C]"}`}
+                className={`font-medium transition-all ${currentPath == link.href ? "text-[#0066A8] hover:text-[#2C89C4] active:text-[#005287]" : "text-[#1C1C1C]/80 hover:text-[#1C1C1C] active:text-[#1C1C1C]/50"}`}
               >
                 <Link href={link.href}>{link.name}</Link>
               </li>
@@ -96,7 +96,7 @@ const Navbar: React.FC = () => {
           </div>
           <Link
             href="/contact-us"
-            className="hidden rounded-[5px] bg-[#0066A8] px-9 py-6 text-lg text-white hover:bg-[#2883EE] xl:block"
+            className="hidden rounded-[5px] bg-[#0066A8] px-9 py-6 text-lg text-white transition-all hover:bg-[#2C89C4] active:bg-[#005287] xl:block"
           >
             <p className="font-semibold">{navbarTranslations("contact")}</p>
           </Link>
@@ -116,7 +116,7 @@ const Navbar: React.FC = () => {
             {navbarLinks.map((link, index) => (
               <li
                 key={index}
-                className={`font-semibold ${currentPath == link.href ? "text-[#0066A8]" : "text-[#1C1C1C]/80"}`}
+                className={`font-semibold ${currentPath == link.href ? "text-[#0066A8] hover:text-[#2C89C4] active:text-[#005287]" : "text-[#1C1C1C]/80 hover:text-[#1C1C1C] active:text-[#1C1C1C]/50"}`}
               >
                 <Link href={link.href} onClick={() => setIsCollapsed(false)}>
                   {link.name}
@@ -126,7 +126,7 @@ const Navbar: React.FC = () => {
           </div>
           <Link
             href="/contact-us"
-            className="rounded-[5px] bg-[#0066A8] px-9 py-6 text-lg text-white hover:bg-[#2883EE]"
+            className="rounded-[5px] bg-[#0066A8] px-9 py-6 text-lg text-white hover:bg-[#2C89C4] active:bg-[#005287]"
           >
             <p className="font-semibold">{navbarTranslations("contact")}</p>
           </Link>

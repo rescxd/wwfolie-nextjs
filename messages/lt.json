@@ -1,69 +1,112 @@
 {
   "Global": {
-    "learn-more": "Sužinok daugiau",
+    "learn-more": "Sužinokite daugiau",
     "make-order": "Užsisakyti"
   },
   "Hero": {
-    "years-of-experience": " Metų <br/> Patirtis ",
-    "satisfied-clients": "Patenkinti <br/> Klientai",
-    "completed-packages": "Baigti <br/> Paketai",
-    "title": "Geriausios kokybės <br/> įpakavimas jūsų regione",
-    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
+    "years-of-experience": "Patirties <br/> metai",
+    "satisfied-clients": "Patenkinti <br/> klientai",
+    "completed-packages": "Įgyvendinti <br/> paketai",
+    "title": "Aukščiausios kokybės <br/> plėvelės pakuotės <br/> Jūsų regione",
+    "subtitle": "Mes esame lyderiai plėvelės pakuotės gamyboje. Siūlome geriausius sprendimus, atitinkančius aukščiausius pramonės standartus.",
     "choose-offer": "Pasirinkite pasiūlymą"
   },
   "Navbar": {
-    "home": "Pradžia",
+    "home": "Pagrindinis",
     "about-us": "Apie mus",
-    "offer": "Pasiūlymas",
-    "opinions": "Nuomonės",
+    "offer": "Paslaugos",
+    "opinions": "Atsiliepimai",
     "find-us": "Raskite mus",
-    "contact": "Susisiekite su mumis"
+    "contact": "Susisiekite"
   },
   "About-us": {
-    "title": "Sužinokite daugiau <br/> apie mūsų verslą",
-    "subtitle": "W&W s.c. yra folijos įpakavimo gamintojas jau 20 metų. Darbuotojų patirtis ir profesionalus komandos įgūdžiai garantuoja aukščiausią pasiūlytų produktų kokybę. Jei ieškote įpakavimo, norite pagerinti įpakavimo procesą arba tiesiog atnaujinti grafinį dizainą, ištirkite mūsų komercinį pasiūlymą.",
-    "great-experience": "Plati patirtis",
+    "title": "Sužinokite daugiau <br/> apie mūsų veiklą",
+    "subtitle": "Įmonė W&W s.c. jau 20 metų yra plėvelės pakuotės gamintoja. Patirtis ir profesionali darbuotojų komanda užtikrina aukščiausios kokybės produktų pasiūlą. Jei ieškote pakuotės, norite pagerinti pakavimo procesą ar tiesiog atnaujinti grafinį dizainą, susipažinkite su mūsų prekybos pasiūlymu.",
+    "great-experience": "Didelė patirtis",
     "many-satisfied-customers": "Daug patenkintų klientų",
-    "several-hundred-completed-projects": "Keli šimtai baigtų projektų",
-    "clients-opinions": "Klientų nuomonės"
+    "several-hundred-completed-projects": "Keli šimtai įgyvendintų projektų",
+    "clients-opinions": "Klientų atsiliepimai"
   },
   "What-we-can-offer": {
-    "title": "Pažiūrėkite, ką <br/> galime jums pasiūlyti",
-    "ldpe-packaging": "LDPE Įpakavimas",
-    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
-    "i-choose-this-offer": "Aš pasirenku šį pasiūlymą",
-    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-printing": "Fleksografinė spauda",
-    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
-    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+    "title": "Sužinokite, ką galime <br/> Jums pasiūlyti",
+    "i-choose-this-offer": "Pasirenku šį pasiūlymą",
+    "offers": [
+      {
+        "title": "LDPE pakuotės",
+        "description": "Lankstūs, patvarūs ir drėgmei atsparūs LDPE pakuotės užtikrina produktų saugumą.",
+        "link": "/ldpe-packaging",
+        "moreInfo": [
+          "Puiki lankstumo savybė, leidžianti saugiai ir efektyviai supakuoti įvairius produktus",
+          "Pakuotės atsparios drėgmei ir daugeliui cheminių medžiagų",
+          "Draugiškos aplinkai, nes jas galima lengvai perdirbti"
+        ]
+      },
+      {
+        "title": "Fleksografinis spaudimas",
+        "description": "Greitas, tikslus fleksografinis spaudimas užtikrina aukštą prezentacijos kokybę ir lankstumą pakuotės medžiagose.",
+        "link": "/flexographic-printing",
+        "moreInfo": [
+          "Užtikrina puikų spaudos kokybę, leidžiantį preciziškai ir estetiškai pristatyti grafinę informaciją",
+          "Greitas spaudimo procesas, užtikrinantis efektyvų pakuotės gamybą",
+          "Lankstumas pasirinkti pakuotės medžiagas"
+        ]
+      }
+    ]
   },
   "Ours-products": {
-    "do-you-have-a-question": "Ar turite klausimą?",
-    "title": "Mūsų įpakavimas <br/> jūsų produktams",
-    "coal": "Anglys",
+    "do-you-have-a-question": "Turite klausimų?",
+    "title": "Mūsų pakuotės <br/> Jūsų produktams",
+    "coal": "Anglis",
     "briquette": "Briketas",
     "pellet": "Granulė",
     "fertilizers": "Trąšos",
     "loose-materials": "Laisvos medžiagos"
   },
   "Ours-clients": {
-    "title": "Patikrinkite, ką sako mūsų klientai <br/> apie mus",
-    "flexographic": "Fleksografinis",
-    "ldpe": "LDPE"
+    "title": "Patikrinkite, ką sako <br/> mūsų klientai",
+    "opinions": [
+      {
+        "name": "Jan Kowalski",
+        "company": "Fleksodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Fleksodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Fleksodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      }
+    ]
   },
   "Our-headquarters": {
-    "title": "Čia yra mūsų centrinė būstinė, laukiami!",
-    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+    "title": "Čia yra mūsų <br/> būstinė, kviečiame!",
+    "subtitle": "Aplankykite mus, kad aptartumėte projekto detales. Šiltai kviečiame susipažinti su mūsų pasiūlymais."
   },
   "Footer": {
-    "description": "W&W s.c. yra profesionalų komanda, <br/> kuri pristatys geriausią jūsų pasirinktų paslaugų kokybę.",
+    "description": "W&W s.c. yra profesionalų komanda, <br/> kuri suteiks Jums geriausią paslaugų <br/> kokybę, kurią pasirinkote.",
     "company-data": "Įmonės duomenys",
     "page-made-by": "Puslapį sukūrė: "
   },
+
   "Flexographic-page": {
     "title": "Fleksografinė spauda",
     "desc": "Taip pat turime dvi fleksografinės spaudos mašinas.",

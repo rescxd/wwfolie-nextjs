@@ -87,15 +87,15 @@ const ChangeLanguage: React.FC = () => {
       <DropdownMenuTrigger asChild>
         <div className="!focus-none mr-9 flex items-center justify-center !outline-none">
           {currentLocaleData && (
-            <div className="inline-flex cursor-pointer items-center gap-[10px]">
+            <div className="group inline-flex cursor-pointer items-center gap-[10px]">
               <Image
                 src={currentLocaleData.icon}
                 alt={currentLocaleData.name}
               />
-              <p className="hidden font-medium uppercase text-[#202430]/70 lg:block lg:font-semibold">
+              <p className="hidden font-medium uppercase text-[#202430]/70 transition-all group-hover:text-[#1C1C1C] group-active:text-[#1C1C1C]/50 lg:block lg:font-semibold">
                 {currentLocaleData.locale}
               </p>
-              <p className="block font-medium text-[#202430]/70 lg:hidden lg:font-semibold">
+              <p className="block font-semibold text-[#1C1C1C]/80 transition-all group-hover:text-[#1C1C1C] group-active:text-[#1C1C1C]/50 lg:hidden lg:font-semibold">
                 {currentLocaleData.name}
               </p>
               <svg
@@ -109,18 +109,19 @@ const ChangeLanguage: React.FC = () => {
                   d="M2.88439 5.18369C3.28125 5.62111 3.96875 5.62111 4.36561 5.18369L6.87126 2.42193C7.45427 1.77933 6.99831 0.75 6.13064 0.75H1.11936C0.251692 0.75 -0.204268 1.77933 0.378745 2.42193L2.88439 5.18369Z"
                   fill="#202430"
                   fillOpacity="0.7"
+                  className="transition-all group-hover:fill-[#1C1C1C] group-active:fill-[#1C1C1C]/50"
                 />
               </svg>
             </div>
           )}
         </div>
       </DropdownMenuTrigger>
-      <DropdownMenuContent className="ml-7 grid gap-4 rounded-[20px] py-8 pl-8 pr-10 lg:ml-0 lg:mt-6 lg:gap-7">
+      <DropdownMenuContent className="ml-7 grid rounded-[20px] py-8 pl-8 pr-10 lg:ml-0 lg:mt-6">
         {locales.map((locale, index) => (
           <DropdownMenuItem
             key={index}
             asChild
-            className="!focus:outline-none inline-flex items-start justify-start gap-[10px] rounded-xl !outline-none transition-all hover:bg-[#fafafa]"
+            className="!focus:outline-none inline-flex items-start justify-start gap-[10px] rounded-xl py-1 !outline-none transition-all hover:bg-[#fafafa] lg:py-3"
           >
             <button
               onClick={() => changeLanguage(locale.locale)}

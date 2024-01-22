@@ -4,52 +4,35 @@ import checkIconSVG from "@/media/check-icon.svg";
 import img1 from "@/media/img1.png";
 import img2 from "@/media/img2.png";
 import { useTranslations } from "next-intl";
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 
 import { Link } from "@/navigation";
 
+type rawItem = {
+  title: string;
+  description: string;
+  link: string;
+  moreInfo: string[];
+};
+
+type Item = {
+  img: StaticImageData;
+} & rawItem;
+
 const WhatWeCanOffer: React.FC = () => {
   const whatWeCanOfferTranslations = useTranslations("What-we-can-offer");
+  const rawOffers: rawItem[] = whatWeCanOfferTranslations.raw("offers") || [];
+
   const globalTranslations = useTranslations("Global");
 
-  const offers = [
+  const offers: Item[] = [
     {
       img: img1,
-      alt: whatWeCanOfferTranslations("ldpe-packaging"),
-      title: whatWeCanOfferTranslations("ldpe-packaging"),
-      description: whatWeCanOfferTranslations("ldpe-packaging-description"),
-      link: `/ldpe-packaging`,
-      moreInfo: [
-        {
-          text: whatWeCanOfferTranslations("ldpe-short-desc-one"),
-        },
-        {
-          text: whatWeCanOfferTranslations("ldpe-short-desc-two"),
-        },
-        {
-          text: whatWeCanOfferTranslations("ldpe-short-desc-three"),
-        },
-      ],
+      ...rawOffers[0],
     },
     {
       img: img2,
-      alt: whatWeCanOfferTranslations("flexographic-printing"),
-      title: whatWeCanOfferTranslations("flexographic-printing"),
-      description: whatWeCanOfferTranslations(
-        "flexographic-printing-description",
-      ),
-      link: `/flexographic-printing`,
-      moreInfo: [
-        {
-          text: whatWeCanOfferTranslations("flexographic-short-desc-one"),
-        },
-        {
-          text: whatWeCanOfferTranslations("flexographic-short-desc-two"),
-        },
-        {
-          text: whatWeCanOfferTranslations("flexographic-short-desc-three"),
-        },
-      ],
+      ...rawOffers[1],
     },
   ];
 
@@ -66,8 +49,8 @@ const WhatWeCanOffer: React.FC = () => {
             />
           </div>
           <div className="hidden justify-end lg:flex">
-            <Link href="/contact-us" className="inline-flex items-center">
-              <span className="mr-6 text-[18px] font-semibold text-[#1C1C1C]/80">
+            <Link href="/contact-us" className="group inline-flex items-center">
+              <span className="mr-6 text-[18px] font-semibold text-[#1C1C1C]/80 transition-all group-hover:text-[#1C1C1C] group-active:text-[#1C1C1C]/50">
                 {globalTranslations("learn-more")}
               </span>
               <svg
@@ -77,7 +60,13 @@ const WhatWeCanOffer: React.FC = () => {
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
               >
-                <circle cx="20.5" cy="20.5" r="20.5" fill="#0066A8" />
+                <circle
+                  cx="20.5"
+                  cy="20.5"
+                  r="20.5"
+                  fill="#0066A8"
+                  className="transition-all group-hover:fill-[#2C89C4] group-active:fill-[#005287]"
+                />
                 <path
                   d="M26.9986 16.0526C27.0276 15.501 26.6041 15.0304 26.0526 15.0014L17.065 14.5284C16.5135 14.4993 16.0428 14.9229 16.0138 15.4744C15.9848 16.0259 16.4084 16.4966 16.9599 16.5256L24.9488 16.9461L24.5284 24.935C24.4993 25.4865 24.9229 25.9572 25.4744 25.9862C26.0259 26.0152 26.4966 25.5916 26.5256 25.0401L26.9986 16.0526ZM16.669 25.7433L26.669 16.7433L25.331 15.2567L15.331 24.2567L16.669 25.7433Z"
                   fill="white"
@@ -109,7 +98,7 @@ const WhatWeCanOffer: React.FC = () => {
                 </p>
                 <Link
                   href={offer.link}
-                  className="mt-12 rounded-[5px] bg-[#0066A8] px-9 py-6 lg:mt-14"
+                  className="mt-12 rounded-[5px] bg-[#0066A8] px-9 py-6 transition-all hover:bg-[#2C89C4] active:bg-[#005287] lg:mt-14"
                 >
                   <p className="text-[15px] font-semibold text-[#FFFFFF] lg:text-[18px]">
                     {whatWeCanOfferTranslations("i-choose-this-offer")}
@@ -124,7 +113,7 @@ const WhatWeCanOffer: React.FC = () => {
                     >
                       <Image src={checkIconSVG} alt="check-icon" />
                       <span className="ml-5 text-[15px] font-medium leading-7 text-[#1C1C1C]/80 lg:text-base">
-                        {info.text}
+                        {info}
                       </span>
                     </div>
                   ))}
@@ -135,7 +124,7 @@ const WhatWeCanOffer: React.FC = () => {
         </div>
         <Link
           href="/contact-us"
-          className="mt-[50px] inline-flex h-fit w-full items-center justify-center lg:hidden"
+          className="group mt-[50px] inline-flex h-fit w-full items-center justify-center lg:hidden"
         >
           <span className="mr-6 text-[18px] font-semibold text-[#1C1C1C]/80">
             {globalTranslations("learn-more")}
@@ -147,7 +136,13 @@ const WhatWeCanOffer: React.FC = () => {
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
           >
-            <circle cx="20.5" cy="20.5" r="20.5" fill="#0066A8" />
+            <circle
+              cx="20.5"
+              cy="20.5"
+              r="20.5"
+              fill="#0066A8"
+              className="transition-all group-hover:fill-[#2C89C4] group-active:fill-[#005287]"
+            />
             <path
               d="M26.9986 16.0526C27.0276 15.501 26.6041 15.0304 26.0526 15.0014L17.065 14.5284C16.5135 14.4993 16.0428 14.9229 16.0138 15.4744C15.9848 16.0259 16.4084 16.4966 16.9599 16.5256L24.9488 16.9461L24.5284 24.935C24.4993 25.4865 24.9229 25.9572 25.4744 25.9862C26.0259 26.0152 26.4966 25.5916 26.5256 25.0401L26.9986 16.0526ZM16.669 25.7433L26.669 16.7433L25.331 15.2567L15.331 24.2567L16.669 25.7433Z"
               fill="white"

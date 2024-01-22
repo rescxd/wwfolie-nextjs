@@ -1,14 +1,14 @@
 {
   "Global": {
     "learn-more": "Scopri di più",
-    "make-order": "Effettua l'ordine"
+    "make-order": "Effettua un ordine"
   },
   "Hero": {
-    "years-of-experience": " Anni di <br/> Esperienza ",
-    "satisfied-clients": "Clienti <br/> Soddisfatti",
-    "completed-packages": "Pacchetti <br/> Completati",
-    "title": "Migliore qualità <br/> imballaggio nella tua zona",
-    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
+    "years-of-experience": "Anni <br/> di esperienza",
+    "satisfied-clients": "Clienti <br/> soddisfatti",
+    "completed-packages": "Pacchetti <br/> completati",
+    "title": "Imballaggi in pellicola <br/> di alta qualità <br/> nella tua zona",
+    "subtitle": "Siamo leader nella produzione di imballaggi in pellicola. Offriamo le migliori soluzioni conformi agli standard più elevati del settore.",
     "choose-offer": "Scegli un'offerta"
   },
   "Navbar": {
@@ -16,30 +16,42 @@
     "about-us": "Chi siamo",
     "offer": "Offerta",
     "opinions": "Opinioni",
-    "find-us": "Trova noi",
-    "contact": "Contattaci"
+    "find-us": "Trova",
+    "contact": "Contatti"
   },
   "About-us": {
-    "title": "Scopri di più <br/> sulla nostra azienda",
-    "subtitle": "W&W s.c. è stata produttrice di imballaggi in pellicola per 20 anni. L'esperienza e il team professionale dei dipendenti garantiscono la massima qualità dei prodotti offerti. Se stai cercando imballaggi, vuoi migliorare il processo di imballaggio o semplicemente rinfrescare il design grafico, esplora la nostra offerta commerciale.",
+    "title": "Scopri di più <br/> sulla nostra attività",
+    "subtitle": "W&W s.c. è un produttore di imballaggi in pellicola da 20 anni. L'esperienza e il team di professionisti garantiscono la massima qualità dei prodotti offerti. Se stai cercando un imballaggio, desideri migliorare il processo di confezionamento o semplicemente rinnovare il design grafico, consulta la nostra offerta commerciale.",
     "great-experience": "Vasta esperienza",
     "many-satisfied-customers": "Molti clienti soddisfatti",
-    "several-hundred-completed-projects": "Diversi centinaia di progetti completati",
+    "several-hundred-completed-projects": "Centinaia di progetti completati",
     "clients-opinions": "Opinioni dei clienti"
   },
   "What-we-can-offer": {
-    "title": "Scopri cosa <br/> possiamo offrirti",
-    "ldpe-packaging": "Imballaggi LDPE",
-    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "title": "Scopri cosa possiamo <br/> offrirti",
     "i-choose-this-offer": "Scelgo questa offerta",
-    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-printing": "Stampa flexografica",
-    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
-    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+    "offers": [
+      {
+        "title": "Imballaggi in LDPE",
+        "description": "Gli imballaggi in LDPE flessibili, resistenti e impermeabili garantiscono la sicurezza dei prodotti.",
+        "link": "/imballaggi-ldpe",
+        "moreInfo": [
+          "Eccellente flessibilità per un'imballaggio sicuro ed efficace di una vasta gamma di prodotti",
+          "Resistenti all'umidità e a molte sostanze chimiche",
+          "Rispettosi dell'ambiente in quanto facilmente riciclabili"
+        ]
+      },
+      {
+        "title": "Stampa flessografica",
+        "description": "La stampa flessografica rapida e precisa offre una qualità di presentazione elevata e flessibilità nei materiali di imballaggio.",
+        "link": "/stampa-flessografica",
+        "moreInfo": [
+          "Offre una qualità di stampa eccellente per una presentazione precisa ed estetica della grafica",
+          "Processo di stampa veloce per una produzione efficiente degli imballaggi",
+          "Flessibilità nella scelta dei materiali di imballaggio"
+        ]
+      }
+    ]
   },
   "Ours-products": {
     "do-you-have-a-question": "Hai una domanda?",
@@ -51,19 +63,50 @@
     "loose-materials": "Materiali sfusi"
   },
   "Ours-clients": {
-    "title": "Guarda cosa dicono i nostri clienti <br/> su di noi",
-    "flexographic": "Flexografico",
-    "ldpe": "LDPE"
+    "title": "Scopri cosa dicono <br/> i nostri clienti",
+    "opinions": [
+      {
+        "name": "Jan Kowalski",
+        "company": "Fleksodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Fleksodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Fleksodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      }
+    ]
   },
   "Our-headquarters": {
-    "title": "Ecco la nostra sede, benvenuto!",
-    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+    "title": "Qui si trova la nostra <br/> sede, ti aspettiamo!",
+    "subtitle": "Vieni a trovarci per discutere i dettagli del progetto. Ti invitiamo a scoprire la nostra offerta."
   },
   "Footer": {
-    "description": "W&W s.c. è un team di professionisti <br/> che offrirà la migliore qualità <br/> dei servizi che scegli.",
+    "description": "W&W s.c. è un team di professionisti che ti <br/> fornirà la migliore qualità dei servizi <br/> che hai scelto.",
     "company-data": "Dati aziendali",
-    "page-made-by": "Pagina creata da: "
+    "page-made-by": "Pagina realizzata da: "
   },
+
   "Flexographic-page": {
     "title": "Stampa flessografica",
     "desc": "Nell'ambito della nostra attività abbiamo due macchine da stampa flessografica.",

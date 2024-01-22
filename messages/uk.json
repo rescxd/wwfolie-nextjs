@@ -4,67 +4,109 @@
     "make-order": "Зробити замовлення"
   },
   "Hero": {
-    "years-of-experience": " Років <br/> Досвіду ",
-    "satisfied-clients": "Задоволені <br/> Клієнти",
-    "completed-packages": "Завершені <br/> Пакети",
-    "title": "Найкраща якість <br/> упаковки у вашому регіоні",
-    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
-    "choose-offer": "Оберіть пропозицію"
+    "years-of-experience": "Роки <br/> Досвіду",
+    "satisfied-clients": "Задоволених <br/> Клієнтів",
+    "completed-packages": "Виконаних <br/> Упаковок",
+    "title": "Найкращі упаковки <br/> з плівки <br/> у вашому регіоні",
+    "subtitle": "Ми є лідером у виробництві плівкових упаковок. Ми пропонуємо найкращі рішення, відповідні найвищим стандартам галузі.",
+    "choose-offer": "Виберіть пропозицію"
   },
   "Navbar": {
     "home": "Головна",
     "about-us": "Про нас",
     "offer": "Пропозиція",
-    "opinions": "Думки",
-    "find-us": "Знайдіть нас",
-    "contact": "Зв'яжіться з нами"
+    "opinions": "Відгуки",
+    "find-us": "Знайти нас",
+    "contact": "Зв'язатися"
   },
   "About-us": {
-    "title": "Дізнайтеся більше <br/> про наш бізнес",
-    "subtitle": "W&W s.c. виробляє фольговану упаковку протягом 20 років. Досвід та професійна команда працівників гарантують найвищу якість пропонованих товарів. Якщо ви шукаєте упаковку, хочете покращити упаковочний процес або просто оновити графічний дизайн, ознайомтесь з нашою комерційною пропозицією.",
-    "great-experience": "Обширний досвід",
+    "title": "Дізнайтеся більше <br/> про нашу діяльність",
+    "subtitle": "Компанія W&W s.c. є виробником поліетиленової упаковки протягом 20 років. Досвід та професійний колектив співробітників гарантують найвищу якість продукції. Якщо ви шукаєте упаковку, бажаєте покращити процес упаковки або просто оновити графічний дизайн, ознайомтесь з нашою комерційною пропозицією.",
+    "great-experience": "Великий досвід",
     "many-satisfied-customers": "Багато задоволених клієнтів",
     "several-hundred-completed-projects": "Декілька сотень завершених проектів",
     "clients-opinions": "Думки клієнтів"
   },
   "What-we-can-offer": {
-    "title": "Перегляньте, що <br/> ми можемо вам запропонувати",
-    "ldpe-packaging": "UPЕ Упаковка",
-    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "title": "Перегляньте, що ми можемо запропонувати",
     "i-choose-this-offer": "Я обираю цю пропозицію",
-    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-printing": "Флексографський друк",
-    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
-    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+    "offers": [
+      {
+        "title": "Упаковка LDPE",
+        "description": "Гнучка, міцна та вологозахисна упаковка LDPE забезпечує безпеку продуктів.",
+        "link": "/ldpe-packaging",
+        "moreInfo": [
+          "Відмінна гнучкість, що дозволяє безпечно та ефективно упаковувати різноманітні продукти",
+          "Упаковка стійка до вологості та багатьох хімічних речовин",
+          "Екологічно чиста, оскільки її легко піддати процесу переробки"
+        ]
+      },
+      {
+        "title": "Флексографічний друк",
+        "description": "Швидкий, точний флексографічний друк надає високу якість презентації та гнучкість у матеріалах упаковки.",
+        "link": "/flexographic-printing",
+        "moreInfo": [
+          "Забезпечує відмінну якість друку, що дозволяє точно та естетично презентувати графіку",
+          "Швидкий процес друку, що сприяє ефективності виробництва упаковок",
+          "Гнучкість у виборі матеріалів упаковки"
+        ]
+      }
+    ]
   },
   "Ours-products": {
-    "do-you-have-a-question": "У вас є питання?",
+    "do-you-have-a-question": "Маєте питання?",
     "title": "Наша упаковка <br/> для ваших продуктів",
-
     "coal": "Вугілля",
     "briquette": "Брикет",
     "pellet": "Пелета",
     "fertilizers": "Добрива",
-    "loose-materials": "Вільні матеріали"
+    "loose-materials": "Сипучі матеріали"
   },
   "Ours-clients": {
-    "title": "Перевірте, що наші клієнти <br/> говорять про нас",
-    "flexographic": "Флексографський",
-    "ldpe": "UPЕ"
+    "title": "Дізнайтеся, що говорять <br/> про нас наші клієнти",
+    "opinions": [
+      {
+        "name": "Jan Kowalski",
+        "company": "Флексодрук",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Флексодрук",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Флексодрук",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      }
+    ]
   },
   "Our-headquarters": {
-    "title": "Ось наша головна квартира, ласкаво просимо!",
-    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+    "title": "Ось наша <br/> головний офіс, запрошуємо!",
+    "subtitle": "Відвідайте нас, щоб обговорити деталі проекту. Ми щиро запрошуємо вас ознайомитися з нашою пропозицією."
   },
   "Footer": {
-    "description": "W&W s.c. - це команда професіоналів <br/> яка поставить на вас найвищу якість <br/> обраних вами послуг.",
+    "description": "W&W s.c. - це команда професіоналів, <br/> які нададуть вам найкращу якість <br/> обраних вами послуг.",
     "company-data": "Дані компанії",
-    "page-made-by": "Сторінка створена: "
+    "page-made-by": "Сторінку створено: "
   },
+
   "Flexographic-page": {
     "title": "Флексографічний друк",
     "desc": "У рамах своєї діяльності ми придбали дві флексографічні машини.",

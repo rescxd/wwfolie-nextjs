@@ -4,12 +4,12 @@
     "make-order": "Bestellung aufgeben"
   },
   "Hero": {
-    "years-of-experience": " Jahre <br/> Erfahrung ",
+    "years-of-experience": "Jahre <br/> Erfahrung",
     "satisfied-clients": "Zufriedene <br/> Kunden",
-    "completed-packages": "Abgeschlossene <br/> Pakete",
-    "title": "Beste Qualität <br/> Verpackung in Ihrer Region",
-    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
-    "choose-offer": "Wählen Sie ein Angebot"
+    "completed-packages": "Abgeschlossene <br/> Aufträge",
+    "title": "Hochwertige <br/> Folienverpackungen <br/> in Ihrer Nähe",
+    "subtitle": "Wir sind führend in der Herstellung von Folienverpackungen. Wir bieten die besten Lösungen nach den höchsten Branchenstandards.",
+    "choose-offer": "Angebot auswählen"
   },
   "Navbar": {
     "home": "Startseite",
@@ -17,53 +17,96 @@
     "offer": "Angebot",
     "opinions": "Meinungen",
     "find-us": "Finden Sie uns",
-    "contact": "Kontaktieren Sie uns"
+    "contact": "Kontakt"
   },
   "About-us": {
     "title": "Erfahren Sie mehr <br/> über unser Unternehmen",
-    "subtitle": "W&W s.c. ist seit 20 Jahren Hersteller von Folienverpackungen. Die Erfahrung und das professionelle Team garantieren die höchste Qualität der angebotenen Produkte. Wenn Sie Verpackungen suchen, den Verpackungsprozess verbessern oder einfach das Grafikdesign auffrischen möchten, erkunden Sie unser kommerzielles Angebot.",
-    "great-experience": "Umfassende Erfahrung",
+    "subtitle": "Die Firma W&W s.c. ist seit 20 Jahren Hersteller von Folienverpackungen. Erfahrung und ein professionelles Team garantieren die höchste Qualität unserer Produkte. Wenn Sie nach Verpackungen suchen, Ihren Verpackungsprozess verbessern oder einfach nur Ihr Grafikdesign aktualisieren möchten, werfen Sie einen Blick auf unser Angebot.",
+    "great-experience": "Große Erfahrung",
     "many-satisfied-customers": "Viele zufriedene Kunden",
     "several-hundred-completed-projects": "Mehrere hundert abgeschlossene Projekte",
     "clients-opinions": "Kundenmeinungen"
   },
   "What-we-can-offer": {
-    "title": "Schauen Sie, was <br/> wir Ihnen anbieten können",
-    "ldpe-packaging": "LDPE-Verpackung",
-    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "title": "Entdecken Sie, was wir Ihnen <br/> bieten können",
     "i-choose-this-offer": "Ich wähle dieses Angebot",
-    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-printing": "Flexografischer Druck",
-    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
-    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+    "offers": [
+      {
+        "title": "LDPE-Verpackungen",
+        "description": "Elastische, strapazierfähige und feuchtigkeitsbeständige LDPE-Verpackungen gewährleisten die Sicherheit Ihrer Produkte.",
+        "link": "/ldpe-packaging",
+        "moreInfo": [
+          "Hervorragende Flexibilität für sicheres und effektives Verpacken verschiedener Produkte",
+          "Verpackungen sind feuchtigkeits- und chemikalienbeständig",
+          "Umweltfreundlich, da sie leicht recycelt werden können"
+        ]
+      },
+      {
+        "title": "Flexodruck",
+        "description": "Der schnelle und präzise Flexodruck bietet eine hohe Druckqualität und Flexibilität bei Verpackungsmaterialien.",
+        "link": "/flexographic-printing",
+        "moreInfo": [
+          "Bietet eine hervorragende Druckqualität für präzente und ästhetische Darstellung von Grafiken",
+          "Schneller Druckprozess für eine effiziente Verpackungsproduktion",
+          "Flexibel in Bezug auf die Auswahl der Verpackungsmaterialien"
+        ]
+      }
+    ]
   },
   "Ours-products": {
     "do-you-have-a-question": "Haben Sie eine Frage?",
-    "title": "Unsere Verpackung <br/> für Ihre Produkte",
+    "title": "Unsere Verpackungen <br/> für Ihre Produkte",
     "coal": "Kohle",
     "briquette": "Brikett",
     "pellet": "Pellet",
-    "fertilizers": "Dünger",
-    "loose-materials": "Lose Materialien"
+    "fertilizers": "Düngemittel",
+    "loose-materials": "Schüttgüter"
   },
   "Ours-clients": {
-    "title": "Schauen Sie, was unsere Kunden <br/> über uns sagen",
-    "flexographic": "Flexografisch",
-    "ldpe": "LDPE"
+    "title": "Lesen Sie, was unsere Kunden <br/> über uns sagen",
+    "opinions": [
+      {
+        "name": "Jan Kowalski",
+        "company": "Flexodruck",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Flexodruck",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Flexodruck",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      }
+    ]
   },
   "Our-headquarters": {
-    "title": "Hier ist unser Hauptsitz, willkommen!",
-    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+    "title": "Hier befindet sich unser <br/> Hauptsitz, besuchen Sie uns!",
+    "subtitle": "Besuchen Sie uns, um Details zu Ihrem Projekt zu besprechen. Wir laden Sie herzlich ein, unser Angebot kennenzulernen."
   },
   "Footer": {
-    "description": "W&W s.c. ist ein Team von Fachleuten <br/> die Ihnen die beste Qualität <br/> der von Ihnen gewählten Dienstleistungen liefern werden.",
+    "description": "W&W s.c. besteht aus einem Team <br/> von Fachleuten, die Ihnen die beste Qualität für die von Ihnen <br/> gewählten Dienstleistungen bieten.",
     "company-data": "Firmendaten",
-    "page-made-by": "Seite erstellt von: "
+    "page-made-by": "Website erstellt von: "
   },
+
   "Flexographic-page": {
     "title": "Flexodruck",
     "desc": "Im Rahmen unserer Geschäftstätigkeit verfügen wir über zwei Flexodruckmaschinen.",

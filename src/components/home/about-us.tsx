@@ -4,7 +4,7 @@ import { Link } from "@/navigation";
 import Image from "next/image";
 
 import checkIconSVG from "@/media/check-icon.svg";
-import WorldMan from "@/media/man-world.png";
+import img from "@/media/img3.png";
 import { useTranslations } from "next-intl";
 
 const AboutUs: React.FC = () => {
@@ -21,8 +21,8 @@ const AboutUs: React.FC = () => {
   return (
     <section id="about-us" className="container mx-auto h-full px-8 pt-14">
       <div className="grid grid-rows-2 items-center gap-[50px] lg:grid-cols-2 lg:grid-rows-none lg:items-start lg:gap-[120px]">
-        <div className="row-span-3 flex aspect-auto h-fit w-full justify-center lg:row-span-1">
-          <Image src={WorldMan} alt="world-men" />
+        <div className="row-span-3 flex aspect-auto h-full w-full items-center justify-center lg:row-span-1">
+          <Image src={img} alt="world-men" />
         </div>
         <div className="flex items-end justify-end lg:mt-16">
           <div className="grid gap-12 text-center lg:w-[540px] lg:text-left">
@@ -56,7 +56,7 @@ const AboutUs: React.FC = () => {
             <div className="flex w-full justify-center lg:justify-start">
               <Link
                 href="/#opinions"
-                className="w-fit rounded-[5px] bg-[#0066A8] px-9 py-6"
+                className="w-fit rounded-[5px] bg-[#0066A8] px-9 py-6 transition-all hover:bg-[#2C89C4] active:bg-[#005287]"
               >
                 <p className="text-[15px] font-semibold text-[#FFFFFF] lg:text-[18px]">
                   {aboutUsTranslations("clients-opinions")}

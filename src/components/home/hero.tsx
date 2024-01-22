@@ -32,7 +32,7 @@ const Hero: React.FC = () => {
 
   const items = [
     {
-      title: "12",
+      title: "20",
       subtitle: heroTranslations("years-of-experience") || "",
     },
     {
@@ -56,29 +56,21 @@ const Hero: React.FC = () => {
               }}
               className="w-full text-[35px] font-semibold leading-[52px] text-[#1C1C1C] md:text-4xl md:leading-[78px] lg:text-6xl lg:leading-[78px]"
             />
-            <p className="mt-12 text-[15px] font-medium leading-7 text-[#1C1C1C]/80 sm:text-[18px] sm:leading-8">
-              Lorem{" "}
-              <span className="font-semibold text-[#1C1C1C]">ipsum dolor</span>{" "}
-              sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam.{" "}
-              <span className="font-semibold text-[#1C1C1C]">
-                Nulla aliquet, urna
-              </span>{" "}
-              ac imperdiet{" "}
-              <span className="font-semibold text-[#1C1C1C]">hendrerit</span>,
-              metus.
+            <p className="mt-12 text-[15px] font-medium leading-7 text-[#1C1C1C]/80 lg:text-[18px] lg:leading-8">
+              {heroTranslations("subtitle")}
             </p>
 
             <div className="mt-[70px] inline-flex md:mt-20">
               <Link
                 href="/#offer"
-                className="rounded-[5px] bg-[#0066A8] px-5 py-6 lg:px-9"
+                className="rounded-[5px] bg-[#0066A8] px-5 py-6 transition-all hover:bg-[#2C89C4] active:bg-[#005287] lg:px-9"
               >
                 <p className="text-[15px] font-semibold leading-6 text-[#FFFFFF] lg:text-[18px]">
                   {heroTranslations("choose-offer")}
                 </p>
               </Link>
               <Link href="/contact-us" className="px-5 py-6 lg:px-9">
-                <p className="text-[15px] font-semibold leading-6 text-[#1C1C1C]/70 lg:text-[18px]">
+                <p className="text-[15px] font-semibold leading-6 text-[#1C1C1C]/70 transition-all hover:text-[#1C1C1C] active:text-[#1C1C1C]/50 lg:text-[18px]">
                   {globalTranslations("learn-more")}
                 </p>
               </Link>

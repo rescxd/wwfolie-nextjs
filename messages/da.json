@@ -1,69 +1,112 @@
 {
   "Global": {
     "learn-more": "Læs mere",
-    "make-order": "Afgiv bestilling"
+    "make-order": "Bestil"
   },
   "Hero": {
-    "years-of-experience": " Års <br/> Erfaring ",
-    "satisfied-clients": "Tilfredse <br/> Kunder",
-    "completed-packages": "Færdiggjorte <br/> Pakker",
-    "title": "Bedste kvalitet <br/> emballage i dit område",
-    "subtitle": "Lorem <span className='font-semibold text-[#1C1C1C]'>ipsum dolor</span> sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. <span className='font-semibold text-[#1C1C1C]'> Nulla aliquet, urna </span> ac imperdiet <span className='font-semibold text-[#1C1C1C]'>hendrerit</span>, metus.",
-    "choose-offer": "Vælg et tilbud"
+    "years-of-experience": "Års <br/> erfaring",
+    "satisfied-clients": "Tilfredse <br/> kunder",
+    "completed-packages": "Færdiggjorte <br/> pakker",
+    "title": "Høj kvalitet <br/> folieemballage <br/> i dit område",
+    "subtitle": "Vi er førende inden for produktion af folieemballage. Vi tilbyder de bedste løsninger i overensstemmelse med branchens højeste standarder.",
+    "choose-offer": "Vælg tilbud"
   },
   "Navbar": {
     "home": "Hjem",
     "about-us": "Om os",
     "offer": "Tilbud",
-    "opinions": "Meninger",
+    "opinions": "Anmeldelser",
     "find-us": "Find os",
-    "contact": "Kontakt os"
+    "contact": "Kontakt"
   },
   "About-us": {
-    "title": "Læs mere <br/> om vores forretning",
-    "subtitle": "W&W s.c. har været producent af folieemballage i 20 år. Erfaringen og det professionelle team af medarbejdere garanterer den højeste kvalitet af de tilbudte produkter. Hvis du leder efter emballage, ønsker at forbedre pakningsprocessen eller bare opfriske det grafiske design, så udforsk vores kommercielle tilbud.",
-    "great-experience": "Omfattende erfaring",
+    "title": "Lær mere <br/> om vores virksomhed",
+    "subtitle": "W&W s.c. har været producent af folieemballage i 20 år. Vores erfaring og professionelle medarbejdere garanterer den højeste kvalitet af vores produkter. Hvis du leder efter emballage, ønsker at forbedre pakningsprocessen eller bare ønsker at opdatere grafisk design, så se vores handelstilbud.",
+    "great-experience": "Stor erfaring",
     "many-satisfied-customers": "Mange tilfredse kunder",
-    "several-hundred-completed-projects": "Adskillige hundrede færdiggjorte projekter",
+    "several-hundred-completed-projects": "Adskillige hundrede afsluttede projekter",
     "clients-opinions": "Kundeanmeldelser"
   },
   "What-we-can-offer": {
-    "title": "Se, hvad <br/> vi kan tilbyde dig",
-    "ldpe-packaging": "LDPE-emballage",
-    "ldpe-packaging-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
+    "title": "Se, hvad vi kan <br/> tilbyde dig",
     "i-choose-this-offer": "Jeg vælger dette tilbud",
-    "ldpe-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "ldpe-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-printing": "Flexografisk trykning",
-    "flexographic-printing-description": "Lorem ipsum dolor sit amet, consectetrr ambro elit. Eitam behicula susipcit consultic.",
-    "flexographic-short-desc-one": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-two": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet.",
-    "flexographic-short-desc-three": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam sit amet."
+    "offers": [
+      {
+        "title": "LDPE-emballage",
+        "description": "Fleksibel, holdbar og fugtbestandig LDPE-emballage sikrer produktets sikkerhed.",
+        "link": "/ldpe-packaging",
+        "moreInfo": [
+          "Fremragende fleksibilitet, der muliggør sikker og effektiv pakning af forskellige produkter",
+          "Emballagen er modstandsdygtig over for fugt og mange kemikalier",
+          "Miljøvenlig, da den nemt kan genanvendes"
+        ]
+      },
+      {
+        "title": "Flexografisk tryk",
+        "description": "Hurtig og præcis flexografisk tryk giver høj kvalitet og fleksibilitet i emballagematerialer.",
+        "link": "/flexographic-printing",
+        "moreInfo": [
+          "Leverer fremragende trykkvalitet, hvilket muliggør præcis og æstetisk præsentation af grafik",
+          "Hurtig trykningsproces, hvilket resulterer i effektiv produktion af emballage",
+          "Fleksibel i valg af emballagematerialer"
+        ]
+      }
+    ]
   },
   "Ours-products": {
     "do-you-have-a-question": "Har du et spørgsmål?",
     "title": "Vores emballage <br/> til dine produkter",
     "coal": "Kul",
-    "briquette": "Briket",
-    "pellet": "Pellet",
+    "briquette": "Briketter",
+    "pellet": "Pellets",
     "fertilizers": "Gødning",
     "loose-materials": "Løse materialer"
   },
   "Ours-clients": {
     "title": "Se, hvad vores kunder <br/> siger om os",
-    "flexographic": "Flexografisk",
-    "ldpe": "LDPE"
+    "opinions": [
+      {
+        "name": "Jan Kowalski",
+        "company": "Flexodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Flexodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "Flexodruk",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      },
+      {
+        "name": "Jan Kowalski",
+        "company": "LDPE",
+        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+      }
+    ]
   },
   "Our-headquarters": {
-    "title": "Her er vores hovedkontor, velkommen!",
-    "subtitle": "Praesent porta risus ac pharetra porttitor. Cras varius ex velit, sit amet volutpat ante lacinia sit amet."
+    "title": "Her er vores hovedkontor, <br/> velkommen!",
+    "subtitle": "Besøg os for at diskutere projektets detaljer. Vi inviterer dig til at lære vores tilbud at kende."
   },
   "Footer": {
-    "description": "W&W s.c. er et hold af fagfolk <br/> der vil levere den bedste kvalitet <br/> af de tjenester, du vælger.",
+    "description": "W&W s.c. er et hold af fagfolk, <br/> der leverer den bedste kvalitet af de tjenester, du vælger.",
     "company-data": "Firmaoplysninger",
     "page-made-by": "Side lavet af: "
   },
+
   "Flexographic-page": {
     "title": "Flexografisk overprint",
     "desc": "I rammer af vores virksomhed råder vi over to flexografiske trykmaskiner.",

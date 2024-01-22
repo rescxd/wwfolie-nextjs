@@ -82,7 +82,7 @@ const Details: React.FC = () => {
             </h1>
             <Link
               href="/contact-us"
-              className="w-fit rounded-[5px] bg-[#0066A8] px-5 py-6 lg:px-9"
+              className="w-fit rounded-[5px] bg-[#0066A8] px-5 py-6 transition-all hover:bg-[#2C89C4] active:bg-[#005287] lg:px-9"
             >
               <p className="text-[15px] font-semibold leading-6 text-[#FFFFFF] lg:text-[18px]">
                 {t("contact-us")}
