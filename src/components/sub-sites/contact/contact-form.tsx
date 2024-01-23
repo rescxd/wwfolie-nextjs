@@ -243,7 +243,7 @@ const ContactForm: React.FC = () => {
 
       {sendEmail && (
         <p
-          className={`text-sm ${sendEmail.success ? "text-green-400" : "text-red-500"} mt-4 w-full text-center lg:mt-0 lg:text-left`}
+          className={`text-sm ${sendEmail.success ? "text-green-400" : "text-red-500"} mt-4 w-full text-center lg:mt-1.5 lg:text-left`}
         >
           {sendEmail.message}
         </p>

@@ -16,7 +16,6 @@ const inter = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL(`${process.env.SITE_URL}`),
   title: process.env.NEXT_PUBLIC_SITE_NAME,
-  description: process.env.NEXT_PUBLIC_SITE_DESCRIPTION,
   keywords: `${process.env.NEXT_PUBLIC_SITE_KEYWORDS}`,
   robots: "index, follow",
 };
