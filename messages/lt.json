@@ -223,6 +223,7 @@
     "topic-max": "Tema negali būti ilgesnė nei 128 simboliai",
     "topic-min": "Tema turi būti bent 8 simboliai",
     "message-max": "Žinutė negali būti ilgesnė nei 512 simboliai",
-    "message-min": "Žinutė turi būti bent 16 simbolių"
+    "message-min": "Žinutė turi būti bent 16 simbolių",
+    "captcha-error": "Nepavyko patikrinti reCAPTCHA"
   }
 }

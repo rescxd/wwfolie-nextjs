@@ -34,17 +34,24 @@ const ContactForm: React.FC = () => {
     setIsPending(() => {
       SendEmail(data)
         .then((sendEmail) => {
-          if (sendEmail) {
+          if (sendEmail.success) {
             setSendEmail({
               message: t("success-sent"),
               success: true,
             });
             reset();
           } else {
-            setSendEmail({
-              message: t("error-sent"),
-              success: false,
-            });
+            if (sendEmail.error == "captcha_err") {
+              setSendEmail({
+                message: t("captcha-error"),
+                success: false,
+              });
+            } else {
+              setSendEmail({
+                message: t("error-sent"),
+                success: false,
+              });
+            }
           }
         })
         .catch((error) => {
@@ -52,7 +59,6 @@ const ContactForm: React.FC = () => {
             message: t("error-sent"),
             success: false,
           });
-          turnstile.reset();
         })
         .finally(() => {
           turnstile.reset();
@@ -116,9 +122,13 @@ const ContactForm: React.FC = () => {
         )}
         <input
           {...register("phoneNumber", {
-            pattern: {
-              value: /^(\+[0-9]{1,3})? ?[0-9]{3} ?[0-9]{3} ?[0-9]{3}$/,
-              message: t("phone-number-invalid"),
+            minLength: {
+              value: 9,
+              message: "min 9",
+            },
+            maxLength: {
+              value: 32,
+              message: "max 32",
             },
           })}
           type="tel"

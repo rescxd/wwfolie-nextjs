@@ -223,6 +223,7 @@
     "topic-max": "Ämne får inte överstiga 128 tecken",
     "topic-min": "Ämne måste innehålla minst 8 tecken",
     "message-max": "Meddelande får inte överstiga 512 tecken",
-    "message-min": "Meddelande måste innehålla minst 16 tecken"
+    "message-min": "Meddelande måste innehålla minst 16 tecken",
+    "captcha-error": "Det gick inte att verifiera reCAPTCHA"
   }
 }

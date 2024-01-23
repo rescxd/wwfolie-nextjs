@@ -223,6 +223,7 @@
     "topic-max": "Topic cannot exceed 128 characters",
     "topic-min": "Topic must be at least 8 characters long",
     "message-max": "Message cannot exceed 512 characters",
-    "message-min": "Message must be at least 16 characters long"
+    "message-min": "Message must be at least 16 characters long",
+    "captcha-error": "Failed to verify reCAPTCHA"
   }
 }

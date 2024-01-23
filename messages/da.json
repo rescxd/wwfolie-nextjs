@@ -223,6 +223,7 @@
     "topic-max": "Emne må ikke overstige 128 tegn",
     "topic-min": "Emne skal indeholde mindst 8 tegn",
     "message-max": "Besked må ikke overstige 512 tegn",
-    "message-min": "Besked skal indeholde mindst 16 tegn"
+    "message-min": "Besked skal indeholde mindst 16 tegn",
+    "captcha-error": "Kunne ikke verificere reCAPTCHA"
   }
 }

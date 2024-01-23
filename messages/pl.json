@@ -223,6 +223,7 @@
     "topic-max": "Temat nie może przekraczać 128 znaków",
     "topic-min": "Temat musi zawierać co najmniej 8 znaków",
     "message-max": "Wiadomość nie może przekraczać 512 znaków",
-    "message-min": "Wiadomość musi zawierać co najmniej 16 znaków"
+    "message-min": "Wiadomość musi zawierać co najmniej 16 znaków",
+    "captcha-error": "Nie udało się zweryfikować reCAPTCHA"
   }
 }

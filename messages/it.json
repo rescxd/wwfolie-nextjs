@@ -223,6 +223,7 @@
     "topic-max": "Argomento non può superare i 128 caratteri",
     "topic-min": "Argomento deve contenere almeno 8 caratteri",
     "message-max": "Messaggio non può superare i 512 caratteri",
-    "message-min": "Messaggio deve contenere almeno 16 caratteri"
+    "message-min": "Messaggio deve contenere almeno 16 caratteri",
+    "captcha-error": "Impossibile verificare reCAPTCHA"
   }
 }

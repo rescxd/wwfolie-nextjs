@@ -220,6 +220,7 @@
     "topic-max": "Thema darf nicht mehr als 128 Zeichen enthalten",
     "topic-min": "Thema muss mindestens 8 Zeichen enthalten",
     "message-max": "Nachricht darf nicht mehr als 512 Zeichen enthalten",
-    "message-min": "Nachricht muss mindestens 16 Zeichen enthalten"
+    "message-min": "Nachricht muss mindestens 16 Zeichen enthalten",
+    "captcha-err": "Captcha ist ungültig"
   }
 }
