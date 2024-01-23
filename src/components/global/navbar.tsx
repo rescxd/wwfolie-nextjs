@@ -126,6 +126,7 @@ const Navbar: React.FC = () => {
           </div>
           <Link
             href="/contact-us"
+            onClick={() => setIsCollapsed(false)}
             className="rounded-[5px] bg-[#0066A8] px-9 py-6 text-lg text-white hover:bg-[#2C89C4] active:bg-[#005287]"
           >
             <p className="font-semibold">{navbarTranslations("contact")}</p>

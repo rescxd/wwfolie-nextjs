@@ -51,30 +51,35 @@ const Details: React.FC = () => {
       <div className="block lg:hidden">
         <ContactForm />
       </div>
-      <div className="grid grid-rows-4 gap-[60px] lg:grid-cols-2 lg:grid-rows-2 lg:gap-[80px]">
+      <div className="grid grid-rows-4 items-start gap-[60px] lg:grid-cols-2 lg:grid-rows-2 lg:gap-[80px]">
         <div className="grid grid-rows-3">
-          <div className="inline-flex items-center">
-            <div className="min-w-12 max-w-12">
-              <p className="font-semibold text-[#1C1C1C] lg:text-[18px]">NIP</p>
-            </div>
-            <p className="font-medium text-[#1C1C1C]/70">5562431340</p>
-          </div>
-          <div className="inline-flex items-center">
+          <div className="inline-flex items-start">
             <div className="min-w-12 max-w-12">
               <EnvelopeIcon className="h-[25px] w-[19px] font-semibold text-[#1C1C1C]" />
             </div>
             <Link
-              href="mailto: kontakt@opakowaniaww.pl"
-              className="font-medium text-[#1C1C1C]/70 "
+              href="mailto: biuro@wwfolie.pl"
+              className="font-medium text-[#1C1C1C]/70"
             >
-              kontakt@opakowaniaww.pl
+              biuro@wwfolie.pl
             </Link>
           </div>
-          <div className="inline-flex items-center">
+          <div className="inline-flex items-start">
+            <div className="min-w-12 max-w-12">
+              <EnvelopeIcon className="h-[25px] w-[19px] font-semibold text-[#1C1C1C]" />
+            </div>
+            <Link
+              href="mailto: faktury@wwfolie.pl"
+              className="font-medium text-[#1C1C1C]/70"
+            >
+              faktury@wwfolie.pl
+            </Link>
+          </div>
+          <div className="inline-flex items-start">
             <div className="min-w-12 max-w-12">
               <MapPinIcon className="h-[25px] w-[19px] font-semibold text-[#1C1C1C]" />
             </div>
-            <p className="font-medium text-[#1C1C1C]/70 ">
+            <p className="font-medium text-[#1C1C1C]/70">
               88-100 Inowrocław ul. Fabryczna 4a
             </p>
           </div>

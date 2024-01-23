@@ -21,7 +21,9 @@ const Footer: React.FC = () => {
                 alt="wwfolie logo"
                 className="h-11 w-auto -translate-y-1 brightness-0 invert filter"
               />
-              <span className="text-2xl font-semibold">W & W s.c.</span>
+              <span className="text-2xl font-semibold">
+                W&W Folie Sp. z o.o.
+              </span>
             </div>
             <p
               className="mb-6 text-center text-[15px] text-white/50 md:text-base lg:text-left"
@@ -31,7 +33,9 @@ const Footer: React.FC = () => {
             />
           </div>
           <div className="flex flex-col items-center pt-16 text-center text-[15px] md:text-base lg:col-span-2 lg:block lg:pt-0 lg:text-left">
-            <h2 className="mb-4 text-[20px] font-semibold">W&W s.c.</h2>
+            <h2 className="mb-4 text-[20px] font-semibold">
+              {footerTranslation("company")}
+            </h2>
             <ul className="space-y-2 text-white/50">
               <li>
                 <Link href="/#about-us">{navbarTranslation("about-us")}</Link>
@@ -49,9 +53,7 @@ const Footer: React.FC = () => {
               {footerTranslation("company-data")}
             </h2>
             <ul className="space-y-2 text-white/50">
-              <li>
-                WEBERRY - <br /> Sławomir Ciechorski
-              </li>
+              <li>W&W Folie Sp. z o.o.</li>
               <li>NIP: 5562431340</li>
               <li>REGON: 093175939</li>
             </ul>
@@ -62,9 +64,7 @@ const Footer: React.FC = () => {
             </h2>
             <ul className="space-y-2 text-white/50">
               <li>
-                <a href="mailto: kontakt@opakowaniaww.pl">
-                  kontakt@opakowaniaww.pl
-                </a>
+                <a href="mailto: biuro@wwfolie.pl">biuro@wwfolie.pl</a>
               </li>
               <li>
                 <a href="tel: +48728587446">+48 72 85 87 446</a>
@@ -76,8 +76,8 @@ const Footer: React.FC = () => {
         <div className="flex flex-col items-center text-sm lg:flex-row lg:items-start lg:justify-between">
           <div className="flex gap-12">
             <p className="text-center font-medium text-[#FFFFFF]/85 lg:text-left">
-              &copy; Copyright {new Date().getFullYear()} W&W s.c. All Rights
-              Reserved.
+              &copy; Copyright {new Date().getFullYear()} W&W Folie Sp. z o.o.
+              All Rights Reserved.
             </p>
           </div>
           <div className="mt-5 flex gap-6 text-sm lg:mt-0">

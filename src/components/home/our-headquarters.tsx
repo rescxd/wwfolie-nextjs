@@ -34,7 +34,7 @@ const contact = [
         />
       </svg>
     ),
-    value: "kontakt@opakowaniaww.pl",
+    value: "kontakt@opakowaniaww.pl - biuro@wwfolie.pl",
   },
   {
     icon: (
@@ -94,7 +94,7 @@ const OurHeadquarters: React.FC = () => {
 
             <div>
               <p className="text-[25px] font-bold tracking-[4%] text-[#0066A8]">
-                W&W s.c.
+                W&W Folie Sp. z o.o.
               </p>
               <p className="inline-flex font-semibold leading-7 text-[#1C1C1C]">
                 Waldemar Orzechowski, <br className="block lg:hidden" />
@@ -106,10 +106,10 @@ const OurHeadquarters: React.FC = () => {
               {contact.map((item, index) => (
                 <div
                   key={index}
-                  className="inline-flex justify-center lg:justify-start"
+                  className="inline-flex items-center justify-center lg:justify-start"
                 >
                   {item.icon}
-                  <span className="ml-5 text-[15px] font-medium text-[#1C1C1C]/70 lg:text-base">
+                  <span className="ml-5 w-fit text-[15px] font-medium text-[#1C1C1C]/70 lg:text-base">
                     {item.value}
                   </span>
                 </div>
