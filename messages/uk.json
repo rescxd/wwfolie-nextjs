@@ -6,7 +6,7 @@
   "Hero": {
     "years-of-experience": "Роки <br/> Досвіду",
     "satisfied-clients": "Задоволених <br/> Клієнтів",
-    "completed-packages": "Виконаних <br/> Упаковок",
+    "completed-packages": "Реалізовані <br/> проекти",
     "title": "Найкращі упаковки <br/> з плівки <br/> у вашому регіоні",
     "subtitle": "Ми є лідером у виробництві плівкових упаковок. Ми пропонуємо найкращі рішення, відповідні найвищим стандартам галузі.",
     "choose-offer": "Виберіть пропозицію"
@@ -21,7 +21,7 @@
   },
   "About-us": {
     "title": "Дізнайтеся більше <br/> про нашу діяльність",
-    "subtitle": "Компанія W&W s.c. є виробником поліетиленової упаковки протягом 20 років. Досвід та професійний колектив співробітників гарантують найвищу якість продукції. Якщо ви шукаєте упаковку, бажаєте покращити процес упаковки або просто оновити графічний дизайн, ознайомтесь з нашою комерційною пропозицією.",
+    "subtitle": "W&W Folie Sp. z o.o. (раніше W&W s.c.) є виробником упаковки з фольги вже понад 25 років. Досвід і професійна команда співробітників є гарантією найвищої якості пропонованої продукції. Якщо ви шукаєте упаковку, хочете вдосконалити процес пакування або просто освіжити дизайн, ознайомтеся з нашою торговою пропозицією.",
     "great-experience": "Великий досвід",
     "many-satisfied-customers": "Багато задоволених клієнтів",
     "several-hundred-completed-projects": "Декілька сотень завершених проектів",
@@ -66,34 +66,19 @@
     "title": "Дізнайтеся, що говорять <br/> про нас наші клієнти",
     "opinions": [
       {
-        "name": "Jan Kowalski",
-        "company": "Флексодрук",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "name": "Łukasz",
+        "company": "Fleksodruk",
+        "opinion": "Швидке виконання в відмінній якості. Рекомендую."
       },
       {
-        "name": "Jan Kowalski",
+        "name": "Anna",
         "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "opinion": "Швидке виконання за розумну ціну."
       },
       {
-        "name": "Jan Kowalski",
-        "company": "Флексодрук",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "Флексодрук",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "name": "Tomasz",
+        "company": "Fleksodruk",
+        "opinion": "Від ідеї до втілення за 14 днів. Супер :)"
       }
     ]
   },

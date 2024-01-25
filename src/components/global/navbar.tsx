@@ -68,17 +68,19 @@ const Navbar: React.FC = () => {
       >
         <Link
           href="/#home"
-          className="flex items-center gap-5 text-lg font-semibold leading-none text-[#202430]"
+          className="flex items-center gap-5 text-base font-semibold leading-none text-[#202430] lg:text-lg"
         >
           <Image
             src={logo}
             alt="wwfolie logo"
-            className="h-11 w-auto -translate-y-1"
+            className="h-10 w-auto -translate-y-1 lg:h-14"
           />
-          <span className="font-semibold">W & W s.c.</span>
+          <span className="text-base font-semibold lg:text-xl">
+            W&W Folie Sp. z o.o.
+          </span>
         </Link>
 
-        <div className="ml-32 hidden xl:flex">
+        <div className="ml-24 hidden xl:flex">
           <ul className="flex gap-10">
             {navbarLinks.map((link, index) => (
               <li

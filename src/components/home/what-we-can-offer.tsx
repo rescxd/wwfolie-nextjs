@@ -1,8 +1,8 @@
 "use client";
 
 import checkIconSVG from "@/media/check-icon.svg";
-import img1 from "@/media/img1.png";
-import img2 from "@/media/img2.png";
+import img2 from "@/media/nadruk.jpg";
+import img1 from "@/media/opakowania-foliowe.jpg";
 import { useTranslations } from "next-intl";
 import Image, { StaticImageData } from "next/image";
 
@@ -87,7 +87,7 @@ const WhatWeCanOffer: React.FC = () => {
               <Image
                 src={offer.img}
                 alt="img1"
-                className="aspect-auto h-fit w-full"
+                className="aspect-auto h-fit w-full rounded-[20px] lg:rounded-[30px]"
               />
               <div className="mt-12 flex w-full flex-col justify-center text-center">
                 <p className="text-xl font-semibold text-[#1C1C1C]/90 lg:text-[25px]">

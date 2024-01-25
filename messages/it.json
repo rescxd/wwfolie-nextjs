@@ -6,7 +6,7 @@
   "Hero": {
     "years-of-experience": "Anni <br/> di esperienza",
     "satisfied-clients": "Clienti <br/> soddisfatti",
-    "completed-packages": "Pacchetti <br/> completati",
+    "completed-packages": "Progetti <br/> completati",
     "title": "Imballaggi in pellicola <br/> di alta qualità <br/> nella tua zona",
     "subtitle": "Siamo leader nella produzione di imballaggi in pellicola. Offriamo le migliori soluzioni conformi agli standard più elevati del settore.",
     "choose-offer": "Scegli un'offerta"
@@ -21,7 +21,7 @@
   },
   "About-us": {
     "title": "Scopri di più <br/> sulla nostra attività",
-    "subtitle": "W&W s.c. è un produttore di imballaggi in pellicola da 20 anni. L'esperienza e il team di professionisti garantiscono la massima qualità dei prodotti offerti. Se stai cercando un imballaggio, desideri migliorare il processo di confezionamento o semplicemente rinnovare il design grafico, consulta la nostra offerta commerciale.",
+    "subtitle": "W&W Folie Sp. z o.o. (ex W&W s.c.) è un produttore di imballaggi in foglio da oltre 25 anni. L'esperienza e la professionalità del team di dipendenti sono la garanzia della massima qualità dei prodotti offerti. Se siete alla ricerca di imballaggi, se volete migliorare il processo di confezionamento o semplicemente rinfrescare il design, consultate la nostra offerta commerciale.",
     "great-experience": "Vasta esperienza",
     "many-satisfied-customers": "Molti clienti soddisfatti",
     "several-hundred-completed-projects": "Centinaia di progetti completati",
@@ -66,34 +66,19 @@
     "title": "Scopri cosa dicono <br/> i nostri clienti",
     "opinions": [
       {
-        "name": "Jan Kowalski",
+        "name": "Łukasz",
         "company": "Fleksodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "opinion": "Realizzazione veloce e di eccellente qualità. Consiglio vivamente."
       },
       {
-        "name": "Jan Kowalski",
+        "name": "Anna",
         "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "opinion": "Realizzazione veloce a un prezzo ragionevole."
       },
       {
-        "name": "Jan Kowalski",
+        "name": "Tomasz",
         "company": "Fleksodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "Fleksodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "opinion": "Dall'idea alla realizzazione in 14 giorni. Fantastico :)"
       }
     ]
   },

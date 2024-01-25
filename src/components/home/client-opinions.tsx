@@ -6,7 +6,7 @@ import {
   CarouselContent,
   CarouselItem,
 } from "@/components/ui/carousel";
-import avatar from "@/media/clients/avatar.png";
+import avatar from "@/media/logo.svg";
 import { useTranslations } from "next-intl";
 import Image, { StaticImageData } from "next/image";
 import { useEffect, useState } from "react";
@@ -52,18 +52,6 @@ const ClientOpinions: React.FC = () => {
       avatar,
       ...rawOpinions[2],
     },
-    {
-      avatar,
-      ...rawOpinions[3],
-    },
-    {
-      avatar,
-      ...rawOpinions[4],
-    },
-    {
-      avatar,
-      ...rawOpinions[5],
-    },
   ];
 
   return (
@@ -79,7 +67,7 @@ const ClientOpinions: React.FC = () => {
             />
           </div>
           <div className="hidden justify-end lg:flex">
-            <div className="inline-flex items-center gap-7">
+            {/* <div className="inline-flex items-center gap-7">
               <button
                 onClick={() => {
                   if (api?.canScrollPrev) {
@@ -148,7 +136,7 @@ const ClientOpinions: React.FC = () => {
                   />
                 </svg>
               </button>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
@@ -170,7 +158,7 @@ const ClientOpinions: React.FC = () => {
                 >
                   <div
                     key={index}
-                    className="rounded-[30px] border border-[#1C1C1C]/20"
+                    className="h-full rounded-[30px] border border-[#1C1C1C]/20"
                   >
                     <div className="grid gap-8 px-10 pb-16 pt-7">
                       <div className="flex items-center">

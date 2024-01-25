@@ -6,7 +6,7 @@
   "Hero": {
     "years-of-experience": "Lat <br/> Doświadczenia",
     "satisfied-clients": "Zadowolonych <br/> Klientów",
-    "completed-packages": "Wykonanych <br/> Opakowań",
+    "completed-packages": "Zrealizowanych <br/> Projektów",
     "title": "Najlepszej jakości <br/> opakowania foliowe <br/> w Twojej okolicy",
     "subtitle": "Jesteśmy liderem w produkcji opakowań foliowych. Oferujemy najlepsze rozwiązania zgodne z najwyższymi standardami branżowymi.",
     "choose-offer": "Wybierz ofertę"
@@ -21,7 +21,7 @@
   },
   "About-us": {
     "title": "Dowiedz się więcej <br/> o naszej działalności",
-    "subtitle": "Firma W&W s.c.od 20 lat jest producentem opakowań foliowych. Doświadczenie oraz profesjonalny zespół pracowników są gwarancją najwyższej jakości oferowanych produktów. Jeśli szukasz opakowania, chcesz ulepszyć proces pakowania lub po prostu odświeżyć szatę graficzną zapoznaj się z naszą ofertą handlową.",
+    "subtitle": "Firma W&W Folie Sp. z o.o. (dawniej W&W s.c.) od ponad 25 lat jest producentem opakowań foliowych. Doświadczenie oraz profesjonalny zespół pracowników są gwarancją najwyższej jakości oferowanych produktów. Jeśli szukasz opakowania, chcesz ulepszyć proces pakowania lub po prostu odświeżyć szatę graficzną zapoznaj się z naszą ofertą handlową.",
     "great-experience": "Duże doświadczenie",
     "many-satisfied-customers": "Wielu zadowolonych klientów",
     "several-hundred-completed-projects": "Kilka set zrealizowanych projektów",
@@ -66,40 +66,25 @@
     "title": "Sprawdź co mówią o <br/> nas nasi klienci",
     "opinions": [
       {
-        "name": "Jan Kowalski",
+        "name": "Łukasz",
         "company": "Fleksodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "opinion": "Szybka realizacja w doskonałej jakości. Gorąco polecam."
       },
       {
-        "name": "Jan Kowalski",
+        "name": "Anna",
         "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "opinion": "Szybka realizacja w rozsądnej cenie."
       },
       {
-        "name": "Jan Kowalski",
+        "name": "Tomasz",
         "company": "Fleksodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "Fleksodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "opinion": "Od pomysłu do realizacji w 14 dni. Mega :)"
       }
     ]
   },
   "Our-headquarters": {
     "title": "Tu znajduje się nasza <br/> siedziba, zapraszamy!",
-    "subtitle": "Odwiedź nas, by omówić szczegóły projektu. Serdecznie zapraszamy do poznania naszej oferty."
+    "subtitle": "Odwiedź nas, by omówić szczegóły projektu. Serdecznie zapraszamy."
   },
   "Footer": {
     "description": "W&W Folie Sp. z o.o. to zespół profesjonalistów, <br/> którzy dostarczą Ci najlepszą jakość <br/> wybranych przez Ciebie usług.",

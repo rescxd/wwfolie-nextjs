@@ -32,15 +32,15 @@ const Hero: React.FC = () => {
 
   const items = [
     {
-      title: "20",
+      title: "25",
       subtitle: heroTranslations("years-of-experience") || "",
     },
     {
-      title: "250+",
+      title: "500",
       subtitle: heroTranslations("satisfied-clients") || "",
     },
     {
-      title: "1500+",
+      title: "3000+",
       subtitle: heroTranslations("completed-packages") || "",
     },
   ];

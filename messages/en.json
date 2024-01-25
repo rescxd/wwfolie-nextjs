@@ -6,7 +6,7 @@
   "Hero": {
     "years-of-experience": " Years of <br/> Experience ",
     "satisfied-clients": "Satisfied <br/> Clients",
-    "completed-packages": "Completed <br/> Packages",
+    "completed-packages": "Completed <br/> Projects",
     "title": "Best quality <br/> packaging in your area",
     "subtitle": "We are a leader in the production of foil packaging. We offer the best solutions in accordance with the highest industry standards.",
     "choose-offer": "Choose an offer"
@@ -21,7 +21,7 @@
   },
   "About-us": {
     "title": "Learn more <br/> about our business",
-    "subtitle": "W&W s.c. has been a producer of foil packaging for 20 years. The experience and professional team of employees guarantee the highest quality of offered products. If you are looking for packaging, want to improve the packing process, or simply refresh the graphic design, explore our commercial offer.",
+    "subtitle": "W&W Folie Sp. z o.o. (formerly W&W s.c.) has been a producer of foil packaging for over 25 years. Experience and a professional team of employees guarantee the highest quality of the offered products. If you are looking for packaging, want to improve the packaging process, or simply refresh the graphic design, please familiarize yourself with our commercial offer.",
     "great-experience": "Extensive experience",
     "many-satisfied-customers": "Many satisfied customers",
     "several-hundred-completed-projects": "Several hundred completed projects",
@@ -66,34 +66,19 @@
     "title": "Check out what our <br/> clients say about us",
     "opinions": [
       {
-        "name": "John Doe",
-        "company": "Flexographic",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "name": "Łukasz",
+        "company": "Flexographic Printing",
+        "opinion": "Fast implementation in excellent quality. Highly recommended."
       },
       {
-        "name": "John Doe",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "name": "Anna",
+        "company": "LDPE Packaging",
+        "opinion": "Fast implementation at a reasonable price."
       },
       {
-        "name": "John Doe",
-        "company": "Flexographic",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "John Doe",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "John Doe",
-        "company": "Flexographic",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "John Doe",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "name": "Tomasz",
+        "company": "Flexographic Printing",
+        "opinion": "From idea to implementation in 14 days. Awesome :)"
       }
     ]
   },

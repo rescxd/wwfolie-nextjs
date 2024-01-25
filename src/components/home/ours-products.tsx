@@ -9,11 +9,11 @@ import {
   CarouselContent,
   CarouselItem,
 } from "@/components/ui/carousel";
-import brykiet from "@/media/products/brykiet.png";
-import materialySypkie from "@/media/products/materialy-sypkie.png";
-import nawozySztuczne from "@/media/products/nawozy-sztuczne.png";
-import pellet from "@/media/products/pellet.png";
-import wegiel from "@/media/products/wegiel.png";
+import brykiet from "@/media/products/brykiet.jpg";
+import materialySypkie from "@/media/products/materialy-sypkie.jpg";
+import nawozySztuczne from "@/media/products/nawozy-sztuczne.jpg";
+import pellet from "@/media/products/pellet.jpg";
+import wegiel from "@/media/products/wegiel.jpg";
 import { useTranslations } from "next-intl";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";

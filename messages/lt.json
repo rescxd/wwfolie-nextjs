@@ -6,7 +6,7 @@
   "Hero": {
     "years-of-experience": "Patirties <br/> metai",
     "satisfied-clients": "Patenkinti <br/> klientai",
-    "completed-packages": "Įgyvendinti <br/> paketai",
+    "completed-packages": "Įgyvendintų <br/> projektų",
     "title": "Aukščiausios kokybės <br/> plėvelės pakuotės <br/> Jūsų regione",
     "subtitle": "Mes esame lyderiai plėvelės pakuotės gamyboje. Siūlome geriausius sprendimus, atitinkančius aukščiausius pramonės standartus.",
     "choose-offer": "Pasirinkite pasiūlymą"
@@ -21,7 +21,7 @@
   },
   "About-us": {
     "title": "Sužinokite daugiau <br/> apie mūsų veiklą",
-    "subtitle": "Įmonė W&W s.c. jau 20 metų yra plėvelės pakuotės gamintoja. Patirtis ir profesionali darbuotojų komanda užtikrina aukščiausios kokybės produktų pasiūlą. Jei ieškote pakuotės, norite pagerinti pakavimo procesą ar tiesiog atnaujinti grafinį dizainą, susipažinkite su mūsų prekybos pasiūlymu.",
+    "subtitle": "W&W Folie Sp. z o.o. (buvusi W&W s.c.) jau daugiau kaip 25 metus gamina folijos pakuotes. Patirtis ir profesionali darbuotojų komanda yra aukščiausios siūlomų gaminių kokybės garantas. Jei ieškote pakuočių, norite patobulinti pakavimo procesą ar tiesiog atnaujinti dizainą, susipažinkite su mūsų prekybos pasiūlymu.",
     "great-experience": "Didelė patirtis",
     "many-satisfied-customers": "Daug patenkintų klientų",
     "several-hundred-completed-projects": "Keli šimtai įgyvendintų projektų",
@@ -66,34 +66,19 @@
     "title": "Patikrinkite, ką sako <br/> mūsų klientai",
     "opinions": [
       {
-        "name": "Jan Kowalski",
-        "company": "Fleksodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "name": "Łukasz",
+        "company": "Fleksografinė spauda",
+        "opinion": "Greitas pristatymas puikios kokybės. Labai rekomenduojama."
       },
       {
-        "name": "Jan Kowalski",
+        "name": "Anna",
         "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "opinion": "Greitas įgyvendinimas už priimtiną kainą."
       },
       {
-        "name": "Jan Kowalski",
-        "company": "Fleksodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "Fleksodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "name": "Tomasz",
+        "company": "Fleksografinė spauda",
+        "opinion": "Nuo koncepcijos iki užbaigimo per 14 dienų. Mega :)"
       }
     ]
   },

@@ -56,6 +56,7 @@ const Footer: React.FC = () => {
               <li>W&W Folie Sp. z o.o.</li>
               <li>NIP: 5562431340</li>
               <li>REGON: 093175939</li>
+              <li>KRS: 0001052012</li>
             </ul>
           </div>
           <div className="flex flex-col items-center pt-16 text-center text-[15px] md:text-base lg:col-span-4 lg:block lg:pt-0 lg:text-left xl:col-span-2">
@@ -68,6 +69,9 @@ const Footer: React.FC = () => {
               </li>
               <li>
                 <a href="tel: +48728587446">+48 72 85 87 446</a>
+              </li>
+              <li>
+                <a href="tel: 52 352 75 03">52 352 75 03</a>
               </li>
             </ul>
           </div>

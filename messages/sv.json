@@ -6,7 +6,7 @@
   "Hero": {
     "years-of-experience": "Års <br/> Erfarenhet",
     "satisfied-clients": "Nöjda <br/> Kunder",
-    "completed-packages": "Färdiga <br/> Förpackningar",
+    "completed-packages": "Genomförda <br/> Projekt",
     "title": "Högkvalitativa <br/> foliepaket <br/> i ditt område",
     "subtitle": "Vi är ledande inom produktion av foliepaket. Vi erbjuder bästa lösningar enligt högsta branschstandarder.",
     "choose-offer": "Välj erbjudande"
@@ -21,7 +21,7 @@
   },
   "About-us": {
     "title": "Lär dig mer <br/> om vår verksamhet",
-    "subtitle": "W&W s.c. har varit en tillverkare av foliepaket i 20 år. Erfarenhet och professionell personal garanterar högsta kvalitet på våra produkter. Om du letar efter förpackningar, vill förbättra förpackningsprocessen eller bara uppdatera grafisk design, ta en titt på vårt erbjudande.",
+    "subtitle": "W&W Folie Sp. z o.o. (tidigare W&W s.c.) har varit en tillverkare av folieförpackningar i över 25 år. Erfarenhet och ett professionellt team av medarbetare är en garanti för högsta kvalitet på de produkter som erbjuds. Om du letar efter förpackningar, vill förbättra förpackningsprocessen eller helt enkelt uppdatera designen, vänligen se vårt handelserbjudande.",
     "great-experience": "Stor erfarenhet",
     "many-satisfied-customers": "Många nöjda kunder",
     "several-hundred-completed-projects": "Flera hundra genomförda projekt",
@@ -66,34 +66,19 @@
     "title": "Se vad våra kunder <br/> säger om oss",
     "opinions": [
       {
-        "name": "Jan Kowalski",
-        "company": "Flexodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "name": "Łukasz",
+        "company": "Flexotryck",
+        "opinion": "Snabb leverans i utmärkt kvalitet. Rekommenderas varmt."
       },
       {
-        "name": "Jan Kowalski",
+        "name": "Anna",
         "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "opinion": "Snabb implementering till ett rimligt pris."
       },
       {
-        "name": "Jan Kowalski",
-        "company": "Flexodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "Flexodruk",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
-      },
-      {
-        "name": "Jan Kowalski",
-        "company": "LDPE",
-        "opinion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ac feugiat quam. Nulla aliquet, urna ac imperdiet hendrerit, metus. Lorem ipsum dolor sit."
+        "name": "Tomasz",
+        "company": "Flexotryck",
+        "opinion": "Från idé till färdigställande på 14 dagar. Mega :)"
       }
     ]
   },
