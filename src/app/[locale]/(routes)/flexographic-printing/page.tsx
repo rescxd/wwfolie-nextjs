@@ -1,7 +1,7 @@
 import Details from "@/components/sub-sites/flexographic-printing/details";
 import Hero from "@/components/sub-sites/hero";
 
-import img from "@/media/img2.png";
+import img from "@/media/nadruk.jpg";
 import { useTranslations } from "next-intl";
 
 export async function generateMetadata({ params }) {

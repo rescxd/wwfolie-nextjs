@@ -1,7 +1,7 @@
 import Hero from "@/components/sub-sites/hero";
 import Details from "@/components/sub-sites/ldpe-packaging/details";
 
-import img from "@/media/img1.png";
+import img from "@/media/opakowania-foliowe.jpg";
 import { useTranslations } from "next-intl";
 
 export async function generateMetadata({ params }) {

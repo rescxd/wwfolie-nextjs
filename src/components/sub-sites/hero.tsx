@@ -18,7 +18,12 @@ const Hero: React.FC<HeroProps> = ({ title, desc, img, features }) => {
     <section id="home" className="container mx-auto h-full px-8 pt-48 lg:pt-56">
       <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-[132px]">
         <div className="flex items-center justify-center lg:block">
-          <Image src={img} alt={desc} width={650} />
+          <Image
+            src={img}
+            alt={desc}
+            width={650}
+            className="rounded-[20px] lg:rounded-[30px]"
+          />
         </div>
         <div className="grid items-center justify-center gap-12 lg:items-start lg:justify-normal">
           <h1 className="text-center text-[25px] font-semibold leading-8 text-[#1C1C1C] md:text-[35px] lg:text-left lg:text-[40px] lg:leading-[52px]">
