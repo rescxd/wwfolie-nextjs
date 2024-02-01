@@ -92,7 +92,7 @@ const OurHeadquarters: React.FC = () => {
               language="pl"
               style="width: 100%; height: 100%; border-radius: 16px;"
               loading="lazy"
-              q="88-100 Inowrocław ul. Fabryczna 4a"
+              q="W&W Folie Sp z o. o."
             />
           </div>
         </div>
