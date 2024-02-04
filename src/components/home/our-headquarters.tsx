@@ -92,7 +92,7 @@ const OurHeadquarters: React.FC = () => {
               language="pl"
               style="width: 100%; height: 100%; border-radius: 16px;"
               loading="lazy"
-              q="W&W Folie Sp z o. o."
+              q="W&W Folie Sp z o. o. Opakowania, Inowrocław"
             />
           </div>
         </div>
