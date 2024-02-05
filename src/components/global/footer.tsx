@@ -54,7 +54,7 @@ const Footer: React.FC = () => {
             </h2>
             <ul className="space-y-2 text-white/50">
               <li>W&W Folie Sp. z o.o.</li>
-              <li>NIP: 5562431340</li>
+              <li>NIP: 5562283684</li>
               <li>REGON: 093175939</li>
               <li>KRS: 0001052012</li>
             </ul>
