@@ -49,7 +49,7 @@ const Hero: React.FC = () => {
     <section id="home" className="min-h-screen bg-[#F7F7F7]">
       <div className="container mx-auto h-full px-8 pb-24 pt-48 lg:pt-56">
         <div className="grid items-center gap-[100px] lg:grid-cols-2">
-          <div className="grid place-items-center text-center lg:block lg:text-left">
+          <div className="grid text-center lg:block lg:text-left">
             <h1
               dangerouslySetInnerHTML={{
                 __html: heroTranslations("title"),
